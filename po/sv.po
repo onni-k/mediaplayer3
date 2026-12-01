@@ -1,6 +1,6 @@
+#
 msgid ""
-msgstr ""
-"Content-Type: text/plain; charset=UTF-8\n"
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
 
 msgid "Ready"
 msgstr "Redo"
@@ -80,8 +80,12 @@ msgstr "Stopp misslyckades"
 msgid "Resume failed"
 msgstr "Återupptagning misslyckades"
 
-msgid "Browse to the desired directory, then press GREEN to set it as the startup directory"
-msgstr "Bläddra till önskad mapp och tryck sedan på GRÖN för att ange den som startmapp"
+msgid ""
+"Browse to the desired directory, then press GREEN to set it as the startup "
+"directory"
+msgstr ""
+"Bläddra till önskad mapp och tryck sedan på GRÖN för att ange den som "
+"startmapp"
 
 msgid "Playlists"
 msgstr "Spellistor"
@@ -173,8 +177,11 @@ msgstr "Spela"
 msgid "Remove from Playlist"
 msgstr "Ta bort från spellista"
 
-msgid "LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Options   MENU: Menu   EXIT: Back"
-msgstr "VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   OK: Alternativ   MENU: Meny   EXIT: Tillbaka"
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Options   MENU: Menu   EXIT: Back"
+msgstr ""
+"VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   OK: Alternativ   MENU: Meny   EXIT:"
+" Tillbaka"
 
 msgid "Local Music"
 msgstr "Lokal musik"
@@ -234,7 +241,8 @@ msgid "Back"
 msgstr "Tillbaka"
 
 msgid "Browse to the desired directory, then press GREEN to set it as the {0}"
-msgstr "Bläddra till önskad mapp och tryck sedan på GRÖN för att ange den som {0}"
+msgstr ""
+"Bläddra till önskad mapp och tryck sedan på GRÖN för att ange den som {0}"
 
 msgid "Channels"
 msgstr "Kanaler"
@@ -272,11 +280,19 @@ msgstr "Genre"
 msgid "History"
 msgstr "Historik"
 
-msgid "LEFT/RIGHT: Panel   UP/DOWN: Move   CH+/CH-: Page   OK: Options   INFO: Search   MENU: Menu   EXIT: Back"
-msgstr "VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   CH+/CH-: Sida   OK: Alternativ   INFO: Sök   MENU: Meny   EXIT: Tillbaka"
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   CH+/CH-: Page   OK: Options   INFO: "
+"Search   MENU: Menu   EXIT: Back"
+msgstr ""
+"VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   CH+/CH-: Sida   OK: Alternativ   "
+"INFO: Sök   MENU: Meny   EXIT: Tillbaka"
 
-msgid "LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Play   INFO: Search   MENU: Menu   EXIT: Back"
-msgstr "VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   OK: Spela   INFO: Sök   MENU: Meny   EXIT: Tillbaka"
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Play   INFO: Search   MENU: Menu   "
+"EXIT: Back"
+msgstr ""
+"VÄNSTER/HÖGER: Panel   UPP/NER: Flytta   OK: Spela   INFO: Sök   MENU: Meny"
+"   EXIT: Tillbaka"
 
 msgid "Loading library, please wait..."
 msgstr "Läser in biblioteket, vänta..."
@@ -287,8 +303,12 @@ msgstr "Sångtext ej tillgänglig."
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
-msgid "MediaPlayer3 could not start:\n%s"
-msgstr "MediaPlayer3 kunde inte starta:\n%s"
+msgid ""
+"MediaPlayer3 could not start:\n"
+"%s"
+msgstr ""
+"MediaPlayer3 kunde inte starta:\n"
+"%s"
 
 msgid "Metadata"
 msgstr "Metadata"
@@ -314,8 +334,16 @@ msgstr "Musikbibliotekets mapp"
 msgid "No information available."
 msgstr "Ingen information tillgänglig."
 
-msgid "No music library available.\n\nUse Library Update from the menu\nafter adding music files."
-msgstr "Inget musikbibliotek tillgängligt.\n\nAnvänd Uppdatera bibliotek i menyn\nefter att ha lagt till musikfiler."
+msgid ""
+"No music library available.\n"
+"\n"
+"Use Library Update from the menu\n"
+"after adding music files."
+msgstr ""
+"Inget musikbibliotek tillgängligt.\n"
+"\n"
+"Använd Uppdatera bibliotek i menyn\n"
+"efter att ha lagt till musikfiler."
 
 msgid "No playable files found."
 msgstr "Inga spelbara filer hittades."
@@ -479,11 +507,19 @@ msgstr "Sångtext inbäddad"
 msgid "Lyrics TXT"
 msgstr "Sångtext TXT"
 
-msgid "LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   PLAY: Play   INFO: Select Playlist   HELP: Help   MENU: Menu   EXIT: Back"
-msgstr "VÄNSTER/HÖGER: Kolumn   UPP/NER: Flytta   OK: Åtgärder   PLAY: Spela   INFO: Välj spellista   HELP: Hjälp   MENU: Meny   EXIT: Tillbaka"
+msgid ""
+"LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   PLAY: Play   INFO: Select"
+" Playlist   HELP: Help   MENU: Menu   EXIT: Back"
+msgstr ""
+"VÄNSTER/HÖGER: Kolumn   UPP/NER: Flytta   OK: Åtgärder   PLAY: Spela   INFO:"
+" Välj spellista   HELP: Hjälp   MENU: Meny   EXIT: Tillbaka"
 
-msgid "LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   INFO: Search   HELP: Help   MENU: Menu   EXIT: Back"
-msgstr "VÄNSTER/HÖGER: Kolumn   UPP/NER: Flytta   OK: Åtgärder   INFO: Sök   HELP: Hjälp   MENU: Meny   EXIT: Tillbaka"
+msgid ""
+"LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   INFO: Search   HELP: Help"
+"   MENU: Menu   EXIT: Back"
+msgstr ""
+"VÄNSTER/HÖGER: Kolumn   UPP/NER: Flytta   OK: Åtgärder   INFO: Sök   HELP: "
+"Hjälp   MENU: Meny   EXIT: Tillbaka"
 
 msgid "Clear the local station database?"
 msgstr "Rensa den lokala stationsdatabasen?"
@@ -494,8 +530,13 @@ msgstr "Laddar ner stationsdatabas, vänta..."
 msgid "No stations available yet. Download the station database now?"
 msgstr "Inga stationer tillgängliga ännu. Ladda ner stationsdatabasen nu?"
 
-msgid "OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   RED: Update Station Database   BLUE: Clear Station List   MENU: Menu   EXIT: Save & Back"
-msgstr "OK: Redigera   VÄNSTER/HÖGER: Ändra   GUL: Rensa radiohistorik   RÖD: Uppdatera stationsdatabas   BLÅ: Rensa stationslista   MENU: Meny   EXIT: Spara & tillbaka"
+msgid ""
+"OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   RED: Update "
+"Station Database   BLUE: Clear Station List   MENU: Menu   EXIT: Save & Back"
+msgstr ""
+"OK: Redigera   VÄNSTER/HÖGER: Ändra   GUL: Rensa radiohistorik   RÖD: "
+"Uppdatera stationsdatabas   BLÅ: Rensa stationslista   MENU: Meny   EXIT: "
+"Spara & tillbaka"
 
 msgid "Station database updated: %d station(s)."
 msgstr "Stationsdatabasen uppdaterad: %d stationer."
@@ -504,7 +545,8 @@ msgid "Station list cleared."
 msgstr "Stationslistan rensad."
 
 msgid "Update failed -- keeping existing database (%d station(s))."
-msgstr "Uppdatering misslyckades -- behåller befintlig databas (%d stationer)."
+msgstr ""
+"Uppdatering misslyckades -- behåller befintlig databas (%d stationer)."
 
 msgid "Update failed. No station data available."
 msgstr "Uppdatering misslyckades. Ingen stationsdata tillgänglig."
@@ -518,8 +560,12 @@ msgstr "Rensa historik"
 msgid "Clear station list"
 msgstr "Rensa stationslista"
 
-msgid "OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   MENU: Menu   EXIT: Save & Back"
-msgstr "OK: Redigera   VÄNSTER/HÖGER: Ändra   GUL: Rensa radiohistorik   MENU: Meny   EXIT: Spara & tillbaka"
+msgid ""
+"OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   MENU: Menu   "
+"EXIT: Save & Back"
+msgstr ""
+"OK: Redigera   VÄNSTER/HÖGER: Ändra   GUL: Rensa radiohistorik   MENU: Meny"
+"   EXIT: Spara & tillbaka"
 
 msgid "Edit playlist"
 msgstr "Redigera spellista"
@@ -747,10 +793,15 @@ msgid "How far each seek key press moves playback."
 msgstr "Hur långt varje tryck på sökningsknappen flyttar uppspelningen."
 
 msgid "How far each lyrics-offset key press shifts timing."
-msgstr "Hur mycket varje tryck på sångtextens tidsförskjutningsknapp ändrar tidsinställningen."
+msgstr ""
+"Hur mycket varje tryck på sångtextens tidsförskjutningsknapp ändrar "
+"tidsinställningen."
 
-msgid "Detect the real codec/bitrate instead of guessing from the file extension."
-msgstr "Identifiera den verkliga kodeken/bithastigheten istället för att gissa utifrån filändelsen."
+msgid ""
+"Detect the real codec/bitrate instead of guessing from the file extension."
+msgstr ""
+"Identifiera den verkliga kodeken/bithastigheten istället för att gissa "
+"utifrån filändelsen."
 
 msgid "Country filter Internet Radio starts with."
 msgstr "Landsfilter som internetradio startar med."
@@ -812,17 +863,27 @@ msgstr "Gräns för radions sökresultat (0 = obegränsat)"
 msgid "Unlimited results for own language"
 msgstr "Obegränsade resultat för eget språk"
 
-msgid "Maximum stations shown per search. 0 shows every match, however many that is."
-msgstr "Max antal stationer som visas per sökning. 0 visar alla träffar, oavsett antal."
+msgid ""
+"Maximum stations shown per search. 0 shows every match, however many that "
+"is."
+msgstr ""
+"Max antal stationer som visas per sökning. 0 visar alla träffar, oavsett "
+"antal."
 
-msgid "Ignore the result limit when the Language filter matches your own app language."
+msgid ""
+"Ignore the result limit when the Language filter matches your own app "
+"language."
 msgstr "Ignorera resultatgränsen när språkfiltret matchar appens eget språk."
 
 msgid "Radio station limit (0 = unlimited)"
 msgstr "Gräns för radiostationer (0 = obegränsat)"
 
-msgid "Maximum stations per search, and per station database update. 0 means no limit -- as many as RadioBrowser actually has."
-msgstr "Max antal stationer per sökning och per uppdatering av stationsdatabasen. 0 innebär ingen gräns -- lika många som RadioBrowser faktiskt har."
+msgid ""
+"Maximum stations per search, and per station database update. 0 means no "
+"limit -- as many as RadioBrowser actually has."
+msgstr ""
+"Max antal stationer per sökning och per uppdatering av stationsdatabasen. 0 "
+"innebär ingen gräns -- lika många som RadioBrowser faktiskt har."
 
 msgid "Download lyrics"
 msgstr "Ladda ner sångtext"
@@ -836,11 +897,17 @@ msgstr "Laddar ner sångtext, vänta..."
 msgid "Synced lyrics downloaded."
 msgstr "Synkroniserad sångtext nedladdad."
 
-msgid "Lyrics downloaded (plain text -- LRCLIB has no synced version for this track)."
-msgstr "Sångtext nedladdad (vanlig text -- LRCLIB har ingen synkroniserad version för det här spåret)."
+msgid ""
+"Lyrics downloaded (plain text -- LRCLIB has no synced version for this "
+"track)."
+msgstr ""
+"Sångtext nedladdad (vanlig text -- LRCLIB har ingen synkroniserad version "
+"för det här spåret)."
 
 msgid "LRCLIB has this track marked as instrumental -- no lyrics to download."
-msgstr "LRCLIB har markerat det här spåret som instrumentalt -- ingen sångtext att ladda ner."
+msgstr ""
+"LRCLIB har markerat det här spåret som instrumentalt -- ingen sångtext att "
+"ladda ner."
 
 msgid "No lyrics found on LRCLIB for this track."
 msgstr "Ingen sångtext hittades på LRCLIB för det här spåret."
@@ -849,10 +916,13 @@ msgid "This track already has lyrics -- nothing downloaded."
 msgstr "Det här spåret har redan sångtext -- inget nedladdat."
 
 msgid "Missing artist/title tags -- can't search LRCLIB for this track."
-msgstr "Artist-/titeltaggar saknas -- det går inte att söka på LRCLIB för det här spåret."
+msgstr ""
+"Artist-/titeltaggar saknas -- det går inte att söka på LRCLIB för det här "
+"spåret."
 
 msgid "Lyrics download failed. Check your network connection."
-msgstr "Nedladdning av sångtext misslyckades. Kontrollera din nätverksanslutning."
+msgstr ""
+"Nedladdning av sångtext misslyckades. Kontrollera din nätverksanslutning."
 
 msgid "synced"
 msgstr "synkroniserad"
@@ -897,7 +967,9 @@ msgid "No cover art available."
 msgstr "Ingen omslagsbild tillgänglig."
 
 msgid "OK / EXIT / YELLOW / LEFT / RIGHT: Close -- UP / DOWN: Adjust timing"
-msgstr "OK / EXIT / GUL / VÄNSTER / HÖGER: Stäng -- UPP / NER: Justera tidsinställning"
+msgstr ""
+"OK / EXIT / GUL / VÄNSTER / HÖGER: Stäng -- UPP / NER: Justera "
+"tidsinställning"
 
 msgid "Download cover art"
 msgstr "Ladda ner omslagsbild"
@@ -921,10 +993,12 @@ msgid "No matching cover art found."
 msgstr "Ingen matchande omslagsbild hittades."
 
 msgid "Missing artist/album tags -- can't search for cover art."
-msgstr "Artist-/albumtaggar saknas -- det går inte att söka efter omslagsbild."
+msgstr ""
+"Artist-/albumtaggar saknas -- det går inte att söka efter omslagsbild."
 
 msgid "Cover art download failed. Check your network connection."
-msgstr "Nedladdning av omslagsbild misslyckades. Kontrollera din nätverksanslutning."
+msgstr ""
+"Nedladdning av omslagsbild misslyckades. Kontrollera din nätverksanslutning."
 
 msgid "saved"
 msgstr "sparad"
@@ -956,11 +1030,19 @@ msgstr "Ladda endast ner sångtext som vanlig text (TXT)"
 msgid "Return to start of playlist"
 msgstr "Återgå till spellistans början"
 
-msgid "The file Browser shows this folder's contents by default. Selected via the file browser with OK."
-msgstr "Filhanteraren visar den här mappens innehåll som standard. Väljs via filhanteraren med OK."
+msgid ""
+"The file Browser shows this folder's contents by default. Selected via the "
+"file browser with OK."
+msgstr ""
+"Filhanteraren visar den här mappens innehåll som standard. Väljs via "
+"filhanteraren med OK."
 
-msgid "The Music Library is built from the audio files under this folder. Selected via the file browser with OK."
-msgstr "Musikbiblioteket byggs från ljudfilerna i den här mappen. Väljs via filhanteraren med OK."
+msgid ""
+"The Music Library is built from the audio files under this folder. Selected "
+"via the file browser with OK."
+msgstr ""
+"Musikbiblioteket byggs från ljudfilerna i den här mappen. Väljs via "
+"filhanteraren med OK."
 
 msgid "Whether the file Browser also shows hidden files (default: no)."
 msgstr "Om filhanteraren även visar dolda filer (standard: nej)."
@@ -974,59 +1056,124 @@ msgstr "Gränssnittsspråk (standard: System)."
 msgid "The program's appearance (default: Light)."
 msgstr "Programmets utseende (standard: Ljust)."
 
-msgid "When the playlist ends, start playing it again from the beginning (default: no)."
-msgstr "När spellistan tar slut, spelas den upp igen från början (standard: nej)."
+msgid ""
+"When the playlist ends, start playing it again from the beginning (default: "
+"no)."
+msgstr ""
+"När spellistan tar slut, spelas den upp igen från början (standard: nej)."
 
-msgid "Play the next track in the playlist once the previous one has finished (default: yes)."
-msgstr "Spela nästa spår i spellistan när det föregående har avslutats (standard: ja)."
+msgid ""
+"Play the next track in the playlist once the previous one has finished "
+"(default: yes)."
+msgstr ""
+"Spela nästa spår i spellistan när det föregående har avslutats (standard: "
+"ja)."
 
-msgid "During playback, seeking jumps this many seconds when you press the seek or page-arrow key (default: 30)."
-msgstr "Under uppspelning hoppar sökningen så här många sekunder när du trycker på sökningsknappen eller sidpilstangenten (standard: 30)."
+msgid ""
+"During playback, seeking jumps this many seconds when you press the seek or "
+"page-arrow key (default: 30)."
+msgstr ""
+"Under uppspelning hoppar sökningen så här många sekunder när du trycker på "
+"sökningsknappen eller sidpilstangenten (standard: 30)."
 
-msgid "If you want to change the timing of the scrolling lyrics, the UP/DOWN keys shift the timing by this much each press."
-msgstr "Om du vill ändra tidsinställningen för den rullande sångtexten flyttar UPP/NER-tangenterna tidsinställningen med detta värde per tryck."
+msgid ""
+"If you want to change the timing of the scrolling lyrics, the UP/DOWN keys "
+"shift the timing by this much each press."
+msgstr ""
+"Om du vill ändra tidsinställningen för den rullande sångtexten flyttar "
+"UPP/NER-tangenterna tidsinställningen med detta värde per tryck."
 
-msgid "Used to find out bitrate info for radio stations, podcasts and local music, and to detect compatibility issues in a stream."
-msgstr "Används för att ta reda på bithastighetsinformation för radiostationer, poddar och lokal musik, samt för att upptäcka kompatibilitetsproblem i en ström."
+msgid ""
+"Used to find out bitrate info for radio stations, podcasts and local music, "
+"and to detect compatibility issues in a stream."
+msgstr ""
+"Används för att ta reda på bithastighetsinformation för radiostationer, "
+"poddar och lokal musik, samt för att upptäcka kompatibilitetsproblem i en "
+"ström."
 
-msgid "This region shows first in Internet Radio's own language list (default: none). Set from the Internet Radio screen by selecting a region and pressing OK."
-msgstr "Den här regionen visas först i internetradions egen språklista (standard: ingen). Ställs in från internetradio-skärmen genom att välja en region och trycka på OK."
+msgid ""
+"This region shows first in Internet Radio's own language list (default: "
+"none). Set from the Internet Radio screen by selecting a region and pressing"
+" OK."
+msgstr ""
+"Den här regionen visas först i internetradions egen språklista (standard: "
+"ingen). Ställs in från internetradio-skärmen genom att välja en region och "
+"trycka på OK."
 
-msgid "This language shows first in Internet Radio's own region list (default: none). Set from the Internet Radio screen by selecting a language and pressing OK."
-msgstr "Det här språket visas först i internetradions egen regionslista (standard: inget). Ställs in från internetradio-skärmen genom att välja ett språk och trycka på OK."
+msgid ""
+"This language shows first in Internet Radio's own region list (default: "
+"none). Set from the Internet Radio screen by selecting a language and "
+"pressing OK."
+msgstr ""
+"Det här språket visas först i internetradions egen regionslista (standard: "
+"inget). Ställs in från internetradio-skärmen genom att välja ett språk och "
+"trycka på OK."
 
-msgid "The RadioBrowser database can hold a lot of stations. This can limit the search, keeping your own database small (default: 0)."
-msgstr "RadioBrowser-databasen kan innehålla väldigt många stationer. Detta kan begränsa sökningen och hålla din egen databas liten (standard: 0)."
+msgid ""
+"The RadioBrowser database can hold a lot of stations. This can limit the "
+"search, keeping your own database small (default: 0)."
+msgstr ""
+"RadioBrowser-databasen kan innehålla väldigt många stationer. Detta kan "
+"begränsa sökningen och hålla din egen databas liten (standard: 0)."
 
-msgid "Even while limiting the database, you can still search for all stations in your own current language (default: yes)."
-msgstr "Även när databasen är begränsad kan du fortfarande söka efter alla stationer på ditt aktuella språk (standard: ja)."
+msgid ""
+"Even while limiting the database, you can still search for all stations in "
+"your own current language (default: yes)."
+msgstr ""
+"Även när databasen är begränsad kan du fortfarande söka efter alla stationer"
+" på ditt aktuella språk (standard: ja)."
 
 msgid "At most this many stations are kept in the history list (default: 20)."
 msgstr "Högst så här många stationer sparas i historiklistan (standard: 20)."
 
-msgid "If yes, starting the program goes straight into playing the previous radio station (default: no)."
-msgstr "Om ja, går programmet vid start direkt till att spela den föregående radiostationen (standard: nej)."
+msgid ""
+"If yes, starting the program goes straight into playing the previous radio "
+"station (default: no)."
+msgstr ""
+"Om ja, går programmet vid start direkt till att spela den föregående "
+"radiostationen (standard: nej)."
 
 msgid "May help some radio stations play correctly (default: no)."
-msgstr "Kan hjälpa vissa radiostationer att spelas upp korrekt (standard: nej)."
+msgstr ""
+"Kan hjälpa vissa radiostationer att spelas upp korrekt (standard: nej)."
 
-msgid "If you want radio EPG for Yle's own stations, put your app_id here, from https://developer.yle.fi/"
-msgstr "Om du vill ha radio-EPG för Yles egna stationer, ange din app_id här, från https://developer.yle.fi/"
+msgid ""
+"If you want radio EPG for Yle's own stations, put your app_id here, from "
+"https://developer.yle.fi/"
+msgstr ""
+"Om du vill ha radio-EPG för Yles egna stationer, ange din app_id här, från "
+"https://developer.yle.fi/"
 
-msgid "If you want radio EPG for Yle's own stations, put your app_key here, from https://developer.yle.fi/"
-msgstr "Om du vill ha radio-EPG för Yles egna stationer, ange din app_key här, från https://developer.yle.fi/"
+msgid ""
+"If you want radio EPG for Yle's own stations, put your app_key here, from "
+"https://developer.yle.fi/"
+msgstr ""
+"Om du vill ha radio-EPG för Yles egna stationer, ange din app_key här, från "
+"https://developer.yle.fi/"
 
-msgid "If you want to search podcasts from the Podcast Index service, put your key here, from https://api.podcastindex.org/"
-msgstr "Om du vill söka poddar från tjänsten Podcast Index, ange din nyckel här, från https://api.podcastindex.org/"
+msgid ""
+"If you want to search podcasts from the Podcast Index service, put your key "
+"here, from https://api.podcastindex.org/"
+msgstr ""
+"Om du vill söka poddar från tjänsten Podcast Index, ange din nyckel här, "
+"från https://api.podcastindex.org/"
 
-msgid "If you want to search podcasts from the Podcast Index service, put your secret here, from https://api.podcastindex.org/"
-msgstr "Om du vill söka poddar från tjänsten Podcast Index, ange din hemlighet här, från https://api.podcastindex.org/"
+msgid ""
+"If you want to search podcasts from the Podcast Index service, put your "
+"secret here, from https://api.podcastindex.org/"
+msgstr ""
+"Om du vill söka poddar från tjänsten Podcast Index, ange din hemlighet här, "
+"från https://api.podcastindex.org/"
 
 msgid "(Default: yes)"
 msgstr "(Standard: ja)"
 
-msgid "If you want to look into the program's own behaviour and errors in more depth, choose verbose."
-msgstr "Om du vill undersöka programmets eget beteende och fel mer djupgående, välj Utförlig."
+msgid ""
+"If you want to look into the program's own behaviour and errors in more "
+"depth, choose verbose."
+msgstr ""
+"Om du vill undersöka programmets eget beteende och fel mer djupgående, välj "
+"Utförlig."
 
 msgid "Set as startup directory"
 msgstr "Ange som startmapp"
@@ -1058,14 +1205,30 @@ msgstr "Rensa radions standardspråk"
 msgid "Clear Radio default country"
 msgstr "Rensa radions standardland"
 
-msgid "This region shows second in Internet Radio's own language list, right after \"Any\" (default: none). Set from the Internet Radio screen by selecting a region and pressing OK."
-msgstr "Denna region visas som nummer två i internetradions egen språklista, direkt efter \"Alla\" (standard: ingen). Ställs in från internetradio-skärmen genom att välja en region och trycka på OK."
+msgid ""
+"This region shows second in Internet Radio's own language list, right after "
+"\"Any\" (default: none). Set from the Internet Radio screen by selecting a "
+"region and pressing OK."
+msgstr ""
+"Denna region visas som nummer två i internetradions egen språklista, direkt "
+"efter \"Alla\" (standard: ingen). Ställs in från internetradio-skärmen genom"
+" att välja en region och trycka på OK."
 
-msgid "This language shows second in Internet Radio's own region list, right after \"Any\" (default: none). Set from the Internet Radio screen by selecting a language and pressing OK."
-msgstr "Detta språk visas som nummer två i internetradions egen regionslista, direkt efter \"Alla\" (standard: inget). Ställs in från internetradio-skärmen genom att välja ett språk och trycka på OK."
+msgid ""
+"This language shows second in Internet Radio's own region list, right after "
+"\"Any\" (default: none). Set from the Internet Radio screen by selecting a "
+"language and pressing OK."
+msgstr ""
+"Detta språk visas som nummer två i internetradions egen regionslista, direkt"
+" efter \"Alla\" (standard: inget). Ställs in från internetradio-skärmen "
+"genom att välja ett språk och trycka på OK."
 
-msgid "The program's appearance (default: Light). Test Skin lets you try out a new one safely -- see SKIN_ELEMENTS.md in its own folder."
-msgstr "Programmets utseende (standard: Ljust). Med Test Skin kan du prova ett nytt utseende säkert -- se SKIN_ELEMENTS.md i dess egen mapp."
+msgid ""
+"The program's appearance (default: Light). Test Skin lets you try out a new "
+"one safely -- see SKIN_ELEMENTS.md in its own folder."
+msgstr ""
+"Programmets utseende (standard: Ljust). Med Test Skin kan du prova ett nytt "
+"utseende säkert -- se SKIN_ELEMENTS.md i dess egen mapp."
 
 msgid "Available"
 msgstr "Tillgängliga"
@@ -1115,12 +1278,15 @@ msgstr "sök eller hämta populära podcasts"
 msgid "Search: {0} ({1} podcasts)"
 msgstr "Sök: {0} ({1} podcasts)"
 
-
 msgid "Podcast search limit"
 msgstr "Gräns för podcastsökning"
 
-msgid "Maximum number of podcasts requested from Podcast Index per search or popular-podcasts fetch (10-1000, default 1000)."
-msgstr "Högsta antal podcaster som hämtas från Podcast Index per sökning eller hämtning av populära (10-1000, standard 1000)."
+msgid ""
+"Maximum number of podcasts requested from Podcast Index per search or "
+"popular-podcasts fetch (10-1000, default 1000)."
+msgstr ""
+"Högsta antal podcaster som hämtas från Podcast Index per sökning eller "
+"hämtning av populära (10-1000, standard 1000)."
 
 msgid "Start recording"
 msgstr "Starta inspelning"
@@ -1131,8 +1297,11 @@ msgstr "Stoppa inspelning"
 msgid "Recording started: {0}"
 msgstr "Inspelningen startade: {0}"
 
-msgid "No recording folder available. Set one in Settings, or connect a disk/USB."
-msgstr "Ingen inspelningsmapp tillgänglig. Ange en i inställningarna eller anslut en disk/USB."
+msgid ""
+"No recording folder available. Set one in Settings, or connect a disk/USB."
+msgstr ""
+"Ingen inspelningsmapp tillgänglig. Ange en i inställningarna eller anslut en"
+" disk/USB."
 
 msgid "Not enough free disk space for recording."
 msgstr "Inte tillräckligt med ledigt diskutrymme för inspelning."
@@ -1149,8 +1318,12 @@ msgstr "Inspelningen kunde inte startas."
 msgid "Recording is not supported for this stream type (HLS)."
 msgstr "Inspelning stöds inte för den här strömtypen (HLS)."
 
-msgid "This stream address is a playlist, not a direct stream, so it cannot be recorded."
-msgstr "Den här adressen är en spellista, inte en direkt ström, och kan inte spelas in."
+msgid ""
+"This stream address is a playlist, not a direct stream, so it cannot be "
+"recorded."
+msgstr ""
+"Den här adressen är en spellista, inte en direkt ström, och kan inte spelas "
+"in."
 
 msgid "This address did not return an audio stream, so it cannot be recorded."
 msgstr "Adressen returnerade ingen ljudström och kan inte spelas in."
@@ -1185,8 +1358,13 @@ msgstr "Inspelningar"
 msgid "Recording folder"
 msgstr "Inspelningsmapp"
 
-msgid "Folder where radio recordings are saved (a Radio sub-folder is used). Leave empty for the default: a Recordings folder in MediaPlayer3's own data folder on disk/USB."
-msgstr "Mapp där radioinspelningar sparas (undermappen Radio används). Lämna tomt för standard: en Recordings-mapp i MediaPlayer3:s egen datamapp på disk/USB."
+msgid ""
+"Folder where radio recordings are saved (a Radio sub-folder is used). Leave "
+"empty for the default: a Recordings folder in MediaPlayer3's own data folder"
+" on disk/USB."
+msgstr ""
+"Mapp där radioinspelningar sparas (undermappen Radio används). Lämna tomt "
+"för standard: en Recordings-mapp i MediaPlayer3:s egen datamapp på disk/USB."
 
 msgid "Record episode"
 msgstr "Spela in avsnitt"
@@ -1233,14 +1411,28 @@ msgstr "{0} inspelningar tillagda i spellistan."
 msgid "Radio time shift"
 msgstr "Radio-tidsskift"
 
-msgid "If yes, the playing radio station is buffered on disk (in the recording folder) so you can pause and rewind it; the total time grows while you listen and the remaining time shows the delay behind live. Needs a recording folder on a disk or USB stick (default: yes)."
-msgstr "Om ja, buffras den spelande radiokanalen på disk (i inspelningsmappen) så att du kan pausa och spola tillbaka den. Totaltiden växer medan du lyssnar och återstående tid visar fördröjningen mot live. Kräver en inspelningsmapp på disk eller USB-minne (standard: ja)."
+msgid ""
+"If yes, the playing radio station is buffered on disk (in the recording "
+"folder) so you can pause and rewind it; the total time grows while you "
+"listen and the remaining time shows the delay behind live. Needs a recording"
+" folder on a disk or USB stick (default: yes)."
+msgstr ""
+"Om ja, buffras den spelande radiokanalen på disk (i inspelningsmappen) så "
+"att du kan pausa och spola tillbaka den. Totaltiden växer medan du lyssnar "
+"och återstående tid visar fördröjningen mot live. Kräver en inspelningsmapp "
+"på disk eller USB-minne (standard: ja)."
 
 msgid "Time shift length (minutes)"
 msgstr "Tidsskiftets längd (minuter)"
 
-msgid "How much of the station is kept in the buffer. Older audio is deleted automatically (default: 120, 5-480). 120 minutes of a 128 kbit/s station needs about 120 MB."
-msgstr "Hur mycket av kanalen som sparas i bufferten. Äldre ljud tas bort automatiskt (standard: 120, 5-480). 120 minuter av en 128 kbit/s-kanal kräver cirka 120 MB."
+msgid ""
+"How much of the station is kept in the buffer. Older audio is deleted "
+"automatically (default: 120, 5-480). 120 minutes of a 128 kbit/s station "
+"needs about 120 MB."
+msgstr ""
+"Hur mycket av kanalen som sparas i bufferten. Äldre ljud tas bort "
+"automatiskt (standard: 120, 5-480). 120 minuter av en 128 kbit/s-kanal "
+"kräver cirka 120 MB."
 
 msgid "Jump to live"
 msgstr "Hoppa till live"
@@ -1254,7 +1446,8 @@ msgstr "Från nu"
 msgid "Time shift stopped: disk space ran out. Playing the stream directly."
 msgstr "Tidsskiftet avslutades: diskutrymmet tog slut. Kanalen spelas direkt."
 
-msgid "Time shift stopped: the connection was lost. Playing the stream directly."
+msgid ""
+"Time shift stopped: the connection was lost. Playing the stream directly."
 msgstr "Tidsskiftet avslutades: anslutningen bröts. Kanalen spelas direkt."
 
 msgid "This HLS stream is encrypted, so it cannot be recorded."
@@ -1278,20 +1471,36 @@ msgstr "Identifierar låten..."
 msgid "Match"
 msgstr "Träff"
 
-msgid "Set your AcoustID application key in Settings first (free at acoustid.org/new-application)."
-msgstr "Ange först din AcoustID-programnyckel i inställningarna (gratis på acoustid.org/new-application)."
+msgid ""
+"Set your AcoustID application key in Settings first (free at "
+"acoustid.org/new-application)."
+msgstr ""
+"Ange först din AcoustID-programnyckel i inställningarna (gratis på "
+"acoustid.org/new-application)."
 
 msgid "No tool for making an audio fingerprint was found on this receiver."
 msgstr "Inget verktyg för ljudfingeravtryck hittades på den här mottagaren."
 
-msgid "The bundled fingerprint tool does not run on this receiver's processor. See the log for details."
-msgstr "Det medföljande fingeravtrycksverktyget fungerar inte på den här mottagarens processor. Se loggen för detaljer."
+msgid ""
+"The bundled fingerprint tool does not run on this receiver's processor. See "
+"the log for details."
+msgstr ""
+"Det medföljande fingeravtrycksverktyget fungerar inte på den här mottagarens"
+" processor. Se loggen för detaljer."
 
-msgid "No audio decoder (ffmpeg or gst-launch-1.0) was found on this receiver for song identification."
-msgstr "Ingen ljudavkodare (ffmpeg eller gst-launch-1.0) hittades på den här mottagaren för låtigenkänning."
+msgid ""
+"No audio decoder (ffmpeg or gst-launch-1.0) was found on this receiver for "
+"song identification."
+msgstr ""
+"Ingen ljudavkodare (ffmpeg eller gst-launch-1.0) hittades på den här "
+"mottagaren för låtigenkänning."
 
-msgid "Could not get an audio sample to identify (HLS streams need Radio time shift to be on)."
-msgstr "Det gick inte att få ett ljudprov att identifiera (HLS-strömmar kräver att radions tidsskift är på)."
+msgid ""
+"Could not get an audio sample to identify (HLS streams need Radio time shift"
+" to be on)."
+msgstr ""
+"Det gick inte att få ett ljudprov att identifiera (HLS-strömmar kräver att "
+"radions tidsskift är på)."
 
 msgid "The song was not recognized."
 msgstr "Låten kändes inte igen."
@@ -1311,8 +1520,656 @@ msgstr "AcoustID-programnyckel"
 msgid "fpcalc path (empty = automatic)"
 msgstr "fpcalc-sökväg (tom = automatisk)"
 
-msgid "Used by OK menu > Identify song. Leave empty to use the key bundled with the plugin, or get your own free key at https://acoustid.org/new-application (register an application, copy its API key here)."
-msgstr "Används av OK-menyn > Identifiera låt. Lämna tomt för att använda nyckeln som följer med pluginet, eller skaffa en egen gratis nyckel på https://acoustid.org/new-application (registrera en applikation, kopiera API-nyckeln hit)."
+msgid ""
+"Used by OK menu > Identify song. Leave empty to use the key bundled with the"
+" plugin, or get your own free key at https://acoustid.org/new-application "
+"(register an application, copy its API key here)."
+msgstr ""
+"Används av OK-menyn > Identifiera låt. Lämna tomt för att använda nyckeln "
+"som följer med pluginet, eller skaffa en egen gratis nyckel på "
+"https://acoustid.org/new-application (registrera en applikation, kopiera "
+"API-nyckeln hit)."
 
-msgid "Song identification uses the fingerprint tool bundled with the plugin. Only if you have Chromaprint's fpcalc installed and want to use it instead, enter its full path; leave empty for automatic."
-msgstr "Låtigenkänningen använder fingeravtrycksverktyget som följer med pluginet. Ange full sökväg endast om Chromaprints fpcalc är installerat och du vill använda det; tomt = automatiskt."
+msgid ""
+"Song identification uses the fingerprint tool bundled with the plugin. Only "
+"if you have Chromaprint's fpcalc installed and want to use it instead, enter"
+" its full path; leave empty for automatic."
+msgstr ""
+"Låtigenkänningen använder fingeravtrycksverktyget som följer med pluginet. "
+"Ange full sökväg endast om Chromaprints fpcalc är installerat och du vill "
+"använda det; tomt = automatiskt."
+
+msgid "Found {0}/{1} stations"
+msgstr "Hittade {0}/{1} stationer"
+
+msgid "Auto-play previous channel on Internet Radio"
+msgstr "Spela automatiskt föregående kanal i internetradio"
+
+msgid "Show upper hint row"
+msgstr "Visa övre tipsrad"
+
+msgid "MENU: Settings"
+msgstr "MENU: Inställningar"
+
+msgid "MENU: Save"
+msgstr "MENU: Spara"
+
+msgid "Clear Radio History"
+msgstr "Rensa radiohistorik"
+
+msgid ""
+"The RadioBrowser database can hold a lot of stations. This can limit the "
+"search, keeping your own database small (default: 0). Values over 50000 may "
+"cause problems on some receivers when the saved station list is read back "
+"into memory."
+msgstr ""
+"RadioBrowser-databasen kan innehålla många stationer. Detta kan begränsa "
+"sökningen och hålla din egen databas liten (standard: 0). Värden över 50000 "
+"kan orsaka problem på vissa mottagare när den sparade stationslistan läses "
+"tillbaka till minnet."
+
+msgid ""
+"Shows the OK/MENU/EPG-INFO/HELP/EXIT text row above the colour-button row at"
+" the bottom of each screen. The colour buttons and their own icons stay "
+"visible either way (default: yes)."
+msgstr ""
+"Visar textraden OK/MENU/EPG-INFO/HELP/EXIT ovanför färgknapparnas rad längst"
+" ned på varje skärm. Färgknapparna och deras ikoner syns i båda fallen "
+"(standard: ja)."
+
+msgid ""
+"If yes, choosing Internet Radio from the source menu resumes the last-played"
+" station right away. If no, it opens the channel search list instead "
+"(default: yes)."
+msgstr ""
+"Om ja, återupptas den senast spelade stationen direkt när du väljer "
+"Internetradio i källmenyn. Om nej öppnas kanalsökningslistan i stället "
+"(standard: ja)."
+
+msgid "add the current track to a playlist"
+msgstr "lägg till aktuellt spår i en spellista"
+
+msgid ""
+"add the current track to a playlist, or open the menu if nothing is loaded"
+msgstr ""
+"lägg till aktuellt spår i en spellista, eller öppna menyn om inget är laddat"
+
+msgid "add the selected station to favorites"
+msgstr "lägg till vald station i favoriter"
+
+msgid "add to playlist"
+msgstr "lägg till i spellista"
+
+msgid "add to playlist (or select playlist in the Playlist column)"
+msgstr "lägg till i spellista (eller välj spellista i kolumnen Spellista)"
+
+msgid "change the highlighted setting"
+msgstr "ändra den markerade inställningen"
+
+msgid "clear radio history"
+msgstr "rensa radiohistorik"
+
+msgid "close the fullscreen cover art view"
+msgstr "stäng helskärmsvyn för omslaget"
+
+msgid "close the fullscreen lyrics view"
+msgstr "stäng helskärmsvyn för sångtexten"
+
+msgid "close the menu"
+msgstr "stäng menyn"
+
+msgid "close this information screen"
+msgstr "stäng den här informationsskärmen"
+
+msgid "create a new playlist"
+msgstr "skapa en ny spellista"
+
+msgid "delete the selected playlist, or remove the selected track"
+msgstr "ta bort vald spellista, eller ta bort valt spår"
+
+msgid "edit the highlighted setting"
+msgstr "redigera den markerade inställningen"
+
+msgid "exit MediaPlayer3"
+msgstr "avsluta MediaPlayer3"
+
+msgid "go back"
+msgstr "gå tillbaka"
+
+msgid "move down"
+msgstr "flytta ned"
+
+msgid "move the selected playlist track down"
+msgstr "flytta valt spår i spellistan nedåt"
+
+msgid "move the selected playlist track up"
+msgstr "flytta valt spår i spellistan uppåt"
+
+msgid "move the selected track down"
+msgstr "flytta valt spår nedåt"
+
+msgid "move the selected track up"
+msgstr "flytta valt spår uppåt"
+
+msgid "move to the left panel"
+msgstr "gå till vänster panel"
+
+msgid "move to the next column"
+msgstr "gå till nästa kolumn"
+
+msgid "move to the previous column"
+msgstr "gå till föregående kolumn"
+
+msgid "move to the right panel"
+msgstr "gå till höger panel"
+
+msgid "move up"
+msgstr "flytta upp"
+
+msgid "next page"
+msgstr "nästa sida"
+
+msgid "next track/station"
+msgstr "nästa spår/station"
+
+msgid "open the actions menu"
+msgstr "öppna åtgärdsmenyn"
+
+msgid "open the file browser"
+msgstr "öppna filbläddraren"
+
+msgid "open the main menu"
+msgstr "öppna huvudmenyn"
+
+msgid "open the menu"
+msgstr "öppna menyn"
+
+msgid "open the menu for the current view"
+msgstr "öppna menyn för aktuell vy"
+
+msgid "open settings"
+msgstr "öppna inställningar"
+
+msgid "save the current configuration"
+msgstr "spara nuvarande konfiguration"
+
+msgid "page down"
+msgstr "sida ned"
+
+msgid "page up"
+msgstr "sida upp"
+
+msgid "pause"
+msgstr "paus"
+
+msgid "play"
+msgstr "spela"
+
+msgid "play the selected file"
+msgstr "spela vald fil"
+
+msgid "previous page"
+msgstr "föregående sida"
+
+msgid "previous track/station"
+msgstr "föregående spår/station"
+
+msgid "remove from playlist"
+msgstr "ta bort från spellista"
+
+msgid "remove the current track from a playlist"
+msgstr "ta bort aktuellt spår från en spellista"
+
+msgid "save and exit"
+msgstr "spara och avsluta"
+
+msgid "scroll down"
+msgstr "rulla ned"
+
+msgid "scroll up"
+msgstr "rulla upp"
+
+msgid "search"
+msgstr "sök"
+
+msgid "search by name"
+msgstr "sök efter namn"
+
+msgid "seek backward"
+msgstr "spola bakåt"
+
+msgid "seek backward a short step"
+msgstr "spola bakåt ett kort steg"
+
+msgid "seek forward"
+msgstr "spola framåt"
+
+msgid "seek forward a short step"
+msgstr "spola framåt ett kort steg"
+
+msgid "select the highlighted entry"
+msgstr "välj den markerade posten"
+
+msgid "show information about this screen"
+msgstr "visa information om den här skärmen"
+
+msgid "show lyrics fullscreen"
+msgstr "visa sångtext i helskärm"
+
+msgid "skip to the next track"
+msgstr "hoppa till nästa spår"
+
+msgid "skip to the previous track"
+msgstr "hoppa till föregående spår"
+
+msgid "stop"
+msgstr "stopp"
+
+msgid "subscribe, or add episode to a playlist"
+msgstr "prenumerera, eller lägg till avsnittet i en spellista"
+
+msgid "switch between the player and information views"
+msgstr "växla mellan spelar- och informationsvyerna"
+
+msgid "switch to internet radio"
+msgstr "byt till internetradio"
+
+msgid "unsubscribe"
+msgstr "avsluta prenumerationen"
+
+msgid "update library"
+msgstr "uppdatera biblioteket"
+
+msgid "RED: Remove"
+msgstr "RÖD: Ta bort"
+
+msgid "GREEN: Add"
+msgstr "GRÖN: Lägg till"
+
+msgid "GREEN: Open/Add"
+msgstr "GRÖN: Öppna/Lägg till"
+
+msgid "RED: Playlist"
+msgstr "RÖD: Spellista"
+
+msgid "GREEN: Source"
+msgstr "GRÖN: Källa"
+
+msgid "YELLOW: Lyrics"
+msgstr "GUL: Sångtext"
+
+msgid "BLUE: Player/Info"
+msgstr "BLÅ: Spelare/Info"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "Open/Add"
+msgstr "Öppna/Lägg till"
+
+msgid "Player/Info"
+msgstr "Spelare/Info"
+
+msgid "Add/Select"
+msgstr "Lägg till/Välj"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Add to Playlist"
+msgstr "Lägg till i spellista"
+
+msgid "Delete/Remove"
+msgstr "Ta bort/Radera"
+
+msgid "Subscribe/Add"
+msgstr "Prenumerera/Lägg till"
+
+msgid "New"
+msgstr "Ny"
+
+msgid "Submit fingerprint to AcoustID"
+msgstr "Skicka fingeravtryck till AcoustID"
+
+msgid "AcoustID user key (for submitting)"
+msgstr "AcoustID-användarnyckel (för inskickning)"
+
+msgid ""
+"Needed for OK menu > Submit fingerprint to AcoustID (adds your own music to "
+"the AcoustID database). Get it free: sign in at https://acoustid.org/login "
+"(a MusicBrainz account works), then open https://acoustid.org/api-key and "
+"copy 'Your API key' here. It is personal; do not share it."
+msgstr ""
+"Behövs för OK-menyn > Skicka fingeravtryck till AcoustID (lägger till din "
+"egen musik i AcoustID-databasen). Hämta den gratis: logga in på "
+"https://acoustid.org/login (ett MusicBrainz-konto fungerar), öppna sedan "
+"https://acoustid.org/api-key och kopiera 'Your API key' hit. Den är "
+"personlig; dela den inte."
+
+msgid "Set your AcoustID application key in Settings first."
+msgstr "Ange först din AcoustID-applikationsnyckel i inställningarna."
+
+msgid ""
+"Set your AcoustID user key in Settings first (get it at "
+"https://acoustid.org/api-key after signing in)."
+msgstr ""
+"Ange först din AcoustID-användarnyckel i inställningarna (hämta den på "
+"https://acoustid.org/api-key efter inloggning)."
+
+msgid ""
+"The file has no usable tags. Submitting needs a MusicBrainz ID or both "
+"artist and title in the tags."
+msgstr ""
+"Filen har inga användbara taggar. Inskickning kräver ett MusicBrainz-ID "
+"eller både artist och titel i taggarna."
+
+msgid "The length of the track is not known, so it cannot be submitted."
+msgstr "Spårets längd är okänd, så det kan inte skickas in."
+
+msgid ""
+"No audio decoder (ffmpeg or gst-launch-1.0) was found on this receiver."
+msgstr ""
+"Ingen ljudavkodare (ffmpeg eller gst-launch-1.0) hittades på den här "
+"mottagaren."
+
+msgid "Could not read audio from the file."
+msgstr "Kunde inte läsa ljud från filen."
+
+msgid "Submitting failed: the AcoustID service could not be reached."
+msgstr "Inskickningen misslyckades: AcoustID-tjänsten kunde inte nås."
+
+msgid "A submission is already running."
+msgstr "En inskickning pågår redan."
+
+msgid "Submitting failed."
+msgstr "Inskickningen misslyckades."
+
+msgid ""
+"Making the fingerprint and submitting it. This takes about half a minute..."
+msgstr ""
+"Skapar fingeravtrycket och skickar in det. Det tar ungefär en halv minut..."
+
+msgid ""
+"Submitted: {0}\n"
+"The fingerprint is now in the AcoustID database."
+msgstr ""
+"Inskickat: {0}\n"
+"Fingeravtrycket finns nu i AcoustID-databasen."
+
+msgid ""
+"Submitted: {0}\n"
+"AcoustID is still processing it; it should appear in the database shortly."
+msgstr ""
+"Inskickat: {0}\n"
+"AcoustID bearbetar det fortfarande; det bör snart synas i databasen."
+
+msgid ""
+"This track is already in the AcoustID database as:\n"
+"{0} - {1}\n"
+"\n"
+"Submit it anyway?"
+msgstr ""
+"Det här spåret finns redan i AcoustID-databasen som:\n"
+"{0} - {1}\n"
+"\n"
+"Skicka in det ändå?"
+
+msgid "Identifying song..."
+msgstr "Identifierar låt..."
+
+msgid "Submitting fingerprint..."
+msgstr "Skickar in fingeravtryck..."
+
+msgid "Downloading lyrics..."
+msgstr "Laddar ner sångtexter..."
+
+msgid "Downloading cover art..."
+msgstr "Laddar ner omslag..."
+
+msgid "Searching stations..."
+msgstr "Söker stationer..."
+
+msgid "Updating station database..."
+msgstr "Uppdaterar stationsdatabasen..."
+
+msgid "Lyrics download failed."
+msgstr "Nedladdningen av sångtexter misslyckades."
+
+msgid "Cover art download failed."
+msgstr "Nedladdningen av omslag misslyckades."
+
+msgid "Lyrics download started in the background."
+msgstr "Nedladdningen av sångtexter startade i bakgrunden."
+
+msgid "Cover art download started in the background."
+msgstr "Nedladdningen av omslag startade i bakgrunden."
+
+msgid "MusicBrainz ID: sent with the tags."
+msgstr "MusicBrainz-ID: skickades med taggarna."
+
+msgid ""
+"MusicBrainz ID: not in the tags, so AcoustID can only match by artist and "
+"title. Tag the file with MusicBrainz Picard to link it for sure."
+msgstr ""
+"MusicBrainz-ID: finns inte i taggarna, så AcoustID kan bara matcha på artist"
+" och titel. Tagga filen med MusicBrainz Picard för att länka den säkert."
+
+msgid ""
+"This sound was already known to AcoustID but was not linked to a MusicBrainz"
+" recording."
+msgstr ""
+"Det här ljudet var redan känt av AcoustID men var inte länkat till någon "
+"MusicBrainz-inspelning."
+
+msgid "Loading station filters..."
+msgstr "Laddar stationsfilter..."
+
+msgid "Scanning library..."
+msgstr "Skannar biblioteket..."
+
+msgid "Loading episodes..."
+msgstr "Laddar avsnitt..."
+
+msgid "Searching podcasts..."
+msgstr "Söker podcasts..."
+
+msgid "Fetching popular podcasts..."
+msgstr "Hämtar populära podcasts..."
+
+msgid "Subscribing..."
+msgstr "Prenumererar..."
+
+msgid "Refreshing podcast..."
+msgstr "Uppdaterar podcast..."
+
+msgid "Restore default settings"
+msgstr "Återställ standardinställningar"
+
+msgid "Press OK"
+msgstr "Tryck OK"
+
+msgid ""
+"Press OK to set every setting back to its default value. Your API keys "
+"(AcoustID, Podcast Index, Yle) are kept. Internet Radio then uses the region"
+" of the receiver's time zone as its default region."
+msgstr ""
+"Tryck OK för att återställa alla inställningar till sina standardvärden. "
+"Dina API-nycklar (AcoustID, Podcast Index, Yle) behålls. Internetradion "
+"använder sedan mottagarens tidszonsregion som standardregion."
+
+msgid "Restore all settings to their defaults? Your API keys are kept."
+msgstr ""
+"Återställa alla inställningar till standard? Dina API-nycklar behålls."
+
+msgid "Default settings restored."
+msgstr "Standardinställningarna återställda."
+
+msgid "Add RSS feed"
+msgstr "Lägg till RSS-flöde"
+
+msgid "Adding RSS feed..."
+msgstr "Lägger till RSS-flöde..."
+
+msgid "Added: {0}"
+msgstr "Tillagd: {0}"
+
+msgid ""
+"RSS feed address (e.g. Yle Areena: "
+"https://feeds.yle.fi/areena/v1/series/1-50438875.rss)"
+msgstr ""
+"RSS-flödets adress (t.ex. Yle Areena: "
+"https://feeds.yle.fi/areena/v1/series/1-50438875.rss)"
+
+msgid "Press YELLOW to search or OK to add"
+msgstr "Tryck GUL för att söka eller OK för att lägga till"
+
+msgid ""
+"That is not a valid web address. It should start with http:// or https://."
+msgstr ""
+"Det är inte en giltig webbadress. Den ska börja med http:// eller https://."
+
+msgid "The address did not return an RSS podcast feed."
+msgstr "Adressen gav inget RSS-podcastflöde."
+
+msgid "The feed could not be downloaded."
+msgstr "Flödet kunde inte laddas ner."
+
+msgid "The feed has no playable episodes."
+msgstr "Flödet har inga spelbara avsnitt."
+
+msgid "The feed was read but saving the subscription failed."
+msgstr "Flödet lästes men prenumerationen kunde inte sparas."
+
+msgid "The feed could not be added."
+msgstr "Flödet kunde inte läggas till."
+
+msgid "BLUE: Info"
+msgstr "BLÅ: Info"
+
+msgid "Info"
+msgstr "Info"
+
+msgid ""
+"OK / EXIT / YELLOW: Close -- LEFT / RIGHT: Change view -- UP / DOWN: Adjust "
+"timing"
+msgstr ""
+"OK / EXIT / GUL: Stäng -- VÄNSTER / HÖGER: Byt vy -- UPP / NER: Justera "
+"tidsinställning"
+
+msgid "previous view"
+msgstr "föregående vy"
+
+msgid "next view"
+msgstr "nästa vy"
+
+msgid "Info fullscreen"
+msgstr "Info helskärm"
+
+msgid "YELLOW: Info fullscreen"
+msgstr "GUL: Info helskärm"
+
+msgid ""
+"OK / EXIT / YELLOW: Close -- LEFT / RIGHT / BLUE: Change view -- UP / DOWN: "
+"Scroll / adjust timing"
+msgstr ""
+"OK / EXIT / GUL: Stäng -- VÄNSTER / HÖGER / BLÅ: Byt vy -- UPP / NER: Rulla "
+"/ justera tidsinställning"
+
+msgid "Equalizer"
+msgstr "Equalizer"
+
+msgid "Equalizer settings"
+msgstr "Equalizerinställningar"
+
+msgid "Equalizer audio output"
+msgstr "Equalizerns ljudutgång"
+
+msgid "Preset"
+msgstr "Förinställning"
+
+msgid "Flat"
+msgstr "Plan"
+
+msgid "Bass boost"
+msgstr "Basförstärkning"
+
+msgid "Treble boost"
+msgstr "Diskantförstärkning"
+
+msgid "Vocal"
+msgstr "Sång"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Jazz"
+msgstr "Jazz"
+
+msgid "Classical"
+msgstr "Klassisk"
+
+msgid "Loudness"
+msgstr "Loudness"
+
+msgid "Custom"
+msgstr "Egen"
+
+msgid ""
+"A 10-band equalizer for everything MediaPlayer3 plays. When switched on, the"
+" program checks that the needed GStreamer packages are installed and offers "
+"to install them. Playback then runs through MediaPlayer3's own audio "
+"pipeline (default: no)."
+msgstr ""
+"En 10-bands equalizer för allt MediaPlayer3 spelar. När den slås på "
+"kontrollerar programmet att nödvändiga GStreamer-paket är installerade och "
+"erbjuder att installera dem. Uppspelningen går då via MediaPlayer3:s egen "
+"ljudkedja (standard: nej)."
+
+msgid ""
+"Opens the equalizer: choose a preset or adjust the ten frequency bands with "
+"LEFT/RIGHT."
+msgstr ""
+"Öppnar equalizern: välj en förinställning eller justera de tio "
+"frekvensbanden med VÄNSTER/HÖGER."
+
+msgid ""
+"Which GStreamer audio sink the equalizer uses. Automatic tries ALSA first. "
+"Change it only if there is no sound with the equalizer on."
+msgstr ""
+"Vilken GStreamer-ljudutgång equalizern använder. Automatisk provar ALSA "
+"först. Ändra bara om det inte hörs något ljud med equalizern på."
+
+msgid ""
+"UP/DOWN: select   LEFT/RIGHT: change (dB)   RED: reset to flat   GREEN: save"
+" as preset   OK/EXIT: close"
+msgstr ""
+"UPP/NER: välj   VÄNSTER/HÖGER: ändra (dB)   RÖD: nollställ   GRÖN: spara som"
+" förinställning   OK/EXIT: stäng"
+
+msgid "The equalizer needs software that is not installed yet:"
+msgstr "Equalizern behöver programvara som inte är installerad än:"
+
+msgid "Install it now? This downloads packages from the receiver's feed."
+msgstr "Installera den nu? Paketen laddas ner från mottagarens paketkälla."
+
+msgid "The equalizer is ready to use."
+msgstr "Equalizern är redo att användas."
+
+msgid ""
+"The equalizer could not be enabled. If packages were installed, restart the "
+"receiver's GUI and try again."
+msgstr ""
+"Equalizern kunde inte aktiveras. Om paket installerades, starta om "
+"mottagarens GUI och försök igen."
+
+msgid "BLUE: Equalizer"
+msgstr "BLUE: Equalizer"
+
+msgid "Custom (saved)"
+msgstr "Egen (sparad)"
+
+msgid "Saved as the preset \"Custom (saved)\"."
+msgstr "Sparad som förinställningen \"Egen (sparad)\"."

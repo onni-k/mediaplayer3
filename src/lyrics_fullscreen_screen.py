@@ -136,7 +136,7 @@ from .skin import (
 # entry in the change history above for the generation approach), in
 # the same rounded-card visual style but with no icons and boundaries
 # that actually line up with title/lyrics rows/hint here.
-LYRICS_FULLSCREEN_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+LYRICS_FULLSCREEN_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 LYRICS_FULLSCREEN_DEFAULT_SKIN_VARIANT = "light"
 
@@ -242,7 +242,14 @@ class LyricsFullscreenScreen(Screen, HelpableScreen):
         # own round 149 update, rather than continuing to share dark's
         # plain white-on-slate values as round 112's own crash-fix
         # left it.
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant == "jukebox":
+
+            # 1.5.009: cream panel of the jukebox design, dark brown lyrics text
+            panel_background_color = to_opaque_skin_color("#ECC58E")
+
+            panel_text_color = "#1A1208"
+
+        elif self._skin_variant in ("test_skin", "vintage_radio"):
 
             panel_background_color = to_opaque_skin_color("#1C1610")
 
@@ -274,7 +281,7 @@ class LyricsFullscreenScreen(Screen, HelpableScreen):
         # background images) real image shows through cleanly with no
         # fill colour of its own to ever mismatch again. Light/Dark
         # keep their own existing opaque fill, unchanged.
-        panel_background_attr = "transparent=\"1\"" if self._skin_variant in ("test_skin", "vintage_radio") else f'backgroundColor="{panel_background_color}"'
+        panel_background_attr = "transparent=\"1\"" if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else f'backgroundColor="{panel_background_color}"'
 
         # Round 97, per direct request: the title should read in the
         # same blue tones the windowed Information panel's own title
@@ -294,6 +301,10 @@ class LyricsFullscreenScreen(Screen, HelpableScreen):
         if self._skin_variant == "light":
 
             title_foreground_color = "#036DFA"
+
+        elif self._skin_variant == "jukebox":
+
+            title_foreground_color = "#4FB4FF"
 
         elif self._skin_variant in ("test_skin", "vintage_radio"):
 
@@ -462,7 +473,9 @@ class LyricsFullscreenScreen(Screen, HelpableScreen):
 
         else:
 
-            self["content"] = ScrollLabel(self._static_text)
+            # 1.5.001: starts empty -- the text widget used to start with the static lyrics text and, because
+            # hide() before the widget exists is not reliable, it showed through behind the live rows
+            self["content"] = ScrollLabel("")
 
             self["hint"] = Label(_("OK / EXIT / YELLOW: Close -- LEFT / RIGHT / BLUE: Change view -- UP / DOWN: Scroll / adjust timing"))
 
@@ -609,6 +622,14 @@ class LyricsFullscreenScreen(Screen, HelpableScreen):
         lyrics_window = self._information_panel.getCurrentLyricsWindowData(len(self.LYRICS_WINDOW_ROWS))
 
         if lyrics_window is not None:
+
+            # 1.5.001: empty the text as well as hiding the widget (hide() alone is not reliable on
+            # the first refresh, before the widget has been created -> the old text overlapped the rows)
+            if getattr(self, "_last_content", None) != "":
+
+                self._last_content = ""
+
+                self["content"].setText("")
 
             self["content"].hide()
 

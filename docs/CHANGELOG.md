@@ -1714,6 +1714,219 @@ known since 1.0.0 and unrelated to this release.
 
 ---
 
+### 1.6.000 (2026-12-01) -- public release
+
+Summary of everything since 1.5.000 (the detailed test-build entries 1.5.001 ... 1.5.016 follow below).
+
+New features
+
+- Jukebox skin (Settings -> Skin): a cream, chrome and neon jukebox design. The main screen has the full jukebox
+  picture (Player title and clock plate in the corners); every other window (browser, music library, playlist, podcast,
+  internet radio, settings, fullscreen lyrics) got matching backgrounds, dark brown text, a darker list background and a
+  dark selection bar. Independent of Test Skin, with its own bundled folder.
+- 10-band equalizer (Settings -> Equalizer, BLUE in Settings opens the editor): 29 Hz ... 15 kHz, -12..+12 dB, presets
+  (Flat, Bass boost, Treble boost, Vocal, Rock, Pop, Jazz, Classical, Loudness, Custom), GREEN saves your own preset
+  ("Custom (saved)"). Switching it on checks the needed GStreamer packages and offers to install them with opkg.
+  Playback then runs through MediaPlayer3's own GStreamer pipeline on a worker thread; with the equalizer off nothing
+  changes, and a failing pipeline falls back to the normal Enigma2 service.
+- New translations: Polish, French, Italian and Portuguese (all machine-made, native checks welcome); Swedish, German
+  and Spanish completed. All catalogs contain every text.
+
+Fixes and improvements
+
+- SQLite missing (e.g. a manually copied install): the station search falls back gracefully, the Internet Radio region
+  still follows the time zone, and the app offers to install python3-sqlite3.
+- Upgrade bug: the package's postrm no longer deletes the freshly installed plugin directory (old versions showed an
+  old version number after "updating").
+- Fullscreen lyrics overlay fixed; Vintage Radio and Jukebox hint row layouts fixed.
+- Settings: the selected row is no longer Enigma2's default grey (all skins).
+- STOP then PLAY after Internet Radio now replays the current local track or podcast instead of the radio station.
+
+Notes
+
+- A few things are still open: OpenATV starts time-shifted stations about 6 seconds late; distributions need
+  python3-sqlite3 in the recipe's dependencies and a fresh SRCREV; the equalizer's volume control and audio sink
+  behaviour may differ between images (Settings -> Equalizer audio output).
+
+---
+
+### 1.5.016 (2026-12-01)
+
+- Fixed: after listening to Internet Radio, then local music (or a podcast), STOP followed by PLAY restarted the radio
+  station instead of the current track. The replay now looks only at what was playing last (stream or not), not at
+  whether a radio station had ever been played.
+
+---
+
+### 1.5.015 (2026-12-01)
+
+- New translation: Polish (po/pl.po, all 612 texts, machine-made -- a native check is advisable). The language is picked
+  up automatically (AVAILABLE_LANGUAGES, the radio "own language" mapping -> polish; the bitbake recipe compiles every
+  po/*.po).
+- Translation check: the equalizer texts are present in every catalog (fi, sv, de, es, fr, it, pt, pl). One older text
+  (the long RadioBrowser database limit description) was missing from fi, fr, it and pt and was added.
+
+---
+
+### 1.5.014 (2026-12-01)
+
+- Equalizer editor: GREEN saves the current gains as a new preset "Custom (saved)" (kept in the settings, appears in the
+  preset list and is selected). OK/EXIT still close the editor. The hint line shows the new key.
+
+---
+
+### 1.5.013 (2026-12-01)
+
+- Equalizer editor: the band values did not change with LEFT/RIGHT (a plain integer setting does not step on every
+  image; the log showed the key reaching the band row but the value staying put, and the preset row then matched
+  "Loudness"). Each band is now a selection list "-12 dB" ... "+12 dB", copied to the real setting on every change,
+  and the rows are refreshed after a preset change.
+
+---
+
+### 1.5.012 (2026-11-30)
+
+- The equalizer builds below were first numbered 1.6.000/1.6.001; the version number goes back to the 1.5 series until
+  the equalizer has been tested properly (1.6 follows then).
+- Settings: BLUE opens the equalizer band editor (hint added to the hint rows).
+- Equalizer editor: UP/DOWN are now bound explicitly so the band rows can be reached; the row is detected by index.
+
+### Equalizer test build, first numbered 1.6.001 (2026-11-30)
+
+- Equalizer: fixed GUI freezes (spinner, only the power button helped) while playing local music with the equalizer
+  on. The device log showed Enigma2's main thread blocked for seconds inside GStreamer's query_position(). Every
+  GStreamer call (state changes, seek, position/duration queries, bus messages, band changes) now runs on one private
+  worker thread; the main thread only queues commands and reads cached values.
+
+---
+
+### Equalizer test build, first numbered 1.6.000 (2026-11-30)
+
+- New: 10-band equalizer (29 Hz ... 15 kHz, -12..+12 dB, presets Flat/Bass/Treble/Vocal/Rock/Pop/Jazz/Classical/
+  Loudness/Custom). Settings -> "Equalizer" switches it on; on switching on the plugin checks that python3-pygobject
+  (GStreamer typelib) and gstreamer1.0-plugins-good-equalizer (+ audioconvert/audioresample/playbin/alsa) are present and
+  offers to install them with opkg. "Equalizer settings" opens the band editor (gains are heard live); "Equalizer audio
+  output" picks the GStreamer sink (automatic = ALSA, else autoaudiosink).
+- With the equalizer on, playback runs through MediaPlayer3's own GStreamer pipeline (equalizer.py) instead of an
+  Enigma2 service: pause, seek, progress, lyrics sync, end-of-track, radio ICY titles and codec info are routed to it.
+  With it off nothing changes. If the pipeline cannot start, playback falls back to the normal Enigma2 service.
+- Not device-tested yet: the receiver's volume control may not affect the own pipeline on every image, and the sink
+  choice may need adjusting (Settings -> Equalizer audio output).
+
+---
+
+### 1.5.011 (2026-11-25)
+
+- Settings: the selected row used Enigma2's default grey in every skin; the list now takes the skin's own selection
+  colours (selected_row_bg / selected_row_fg) like the other windows.
+- Jukebox main screen: the playlist's selected row uses the same dark bar (#4C270E) as the other windows.
+
+---
+
+### 1.5.010 (2026-11-25)
+
+- Jukebox skin: the list background (#DDB377) is now a little darker than the cream panel, so the lists stand out.
+
+---
+
+### 1.5.009 (2026-11-25)
+
+- The Jukebox skin now covers every window, not just the main screen: browser, music library, playlist, podcast,
+  internet radio, settings and the fullscreen lyrics view got new backgrounds (cream panels in a chrome frame with an
+  orange neon tube, dark plate for the active tab) and matching colours (dark brown text, neon-blue active tab text,
+  blue hints, dark selection bar). Layout is unchanged. The pictures are generated from the Test Skin template with
+  tools/make_jukebox_screens.py.
+
+---
+
+### 1.5.008 (2026-11-25)
+
+- New skin choice "Jukebox" (Settings -> Skin): an independent copy of the current Test Skin -- the jukebox main
+  screen (cream panels in a chrome and neon frame, Player title and clock plate in the corners) and Test Skin's
+  pictures and palettes for the other screens. It has its own bundled folder (resources/skins/jukebox/), so it works
+  without a .mediaplayer3/test_skin folder; Test Skin stays free for further experiments, like Vintage Radio did.
+- Only the main screen has the jukebox look so far; the other screens follow later.
+
+---
+
+### 1.5.007 (2026-11-13)
+
+- Packaging bug found: the ipk's (and the bitbake recipe's) postrm script did `rm -rf` on the plugin directory.
+  opkg runs the OLD package's postrm after unpacking the new files on an upgrade, so installing a newer ipk over an
+  installed version deleted the new files again (the still-running Enigma2 kept showing the old code from memory, the
+  version in the header row did not change). The script now only removes `__pycache__` folders and empty directories.
+- Upgrading from a version before 1.5.007 still runs the OLD postrm once: remove the old package first
+  (`opkg remove enigma2-plugin-extensions-mediaplayer3`) and then install this one; later upgrades work normally.
+
+---
+
+### 1.5.006 (2026-11-13)
+
+- Test Skin jukebox: the "Player" title moved to the top-left corner and the clock plate (with the clock) to the
+  top-right corner of the picture, both outside the arcs, in the black corners.
+- Note: Enigma2 keeps a plugin's Python files in memory until the GUI is restarted, so after updating the
+  files a full GUI restart is needed (the version in the header row shows which code is running).
+
+---
+
+### 1.5.005 (2026-11-13)
+
+- Test Skin: the main screen now has a "jukebox" design (cream panels in a chrome and neon frame):
+  new background picture (mainscreen_player_active.png, hd 1808x1017 / sd 1084x610; clock plate, colour-button
+  and key icons and the panel header icons are part of the picture), dark text on the panels, neon-blue
+  branding and clock, a five-box hint bar (hint text + colour-button label), a black/grey progress bar.
+  The other screens of the Test Skin are unchanged. The earlier amber layout lives on as "Vintage Radio".
+- To try it on a receiver that already has a .mediaplayer3/test_skin folder, copy the two pictures into its
+  hd/ and sd/ folders (a new folder is filled from the bundled template automatically).
+- Found from the 1.5.004 test: an ipk install brings python3-sqlite3 in by itself; copying files by hand does not
+  (nor the .po -> .mo catalogs, so the program stayed in English).
+
+---
+
+### 1.5.004 (2026-11-12)
+
+- Found from an OpenViX 6.9.006 log: the distribution's own package of 1.5.000 does not depend on
+  python3-sqlite3, so the station search used the slow JSONL fallback ("SQLite not available") and the
+  radio's default region (from the receiver's time zone) was not set, because the country name lookup
+  existed only for SQLite. The lookup now also works from the JSONL station list and, failing that, the
+  system's ISO 3166 table.
+- When SQLite is missing, opening Internet Radio now asks once per session whether to install
+  python3-sqlite3 (opkg); the old menu entry stays. The reason for a failed `import sqlite3` is logged.
+
+---
+
+### 1.5.003 (2026-11-10)
+
+- Swedish, German and Spanish: the 149 texts added since 1.0 (song identification and submitting,
+  background-task messages, RSS feeds, hint rows, key help texts, restore defaults ...) are now
+  translated; every language catalog is complete (fi, en, sv, de, es, fr, it, pt).
+- vintage_radio skin: the MENU hint and the GREEN icon + label moved 65 px left and widened, the YELLOW label
+  widened, so longer translations ("MENU: Impostazioni", "Info a schermo intero") stay on one row.
+
+---
+
+### 1.5.002 (2026-11-09)
+
+- New translations: French, Italian and Portuguese (European Portuguese), complete (all 586 texts).
+  The language follows the receiver's system language (fr / it / pt). The Internet Radio
+  "own language" promotion now also knows french / italian / portuguese. The bitbake recipe
+  compiles every po/*.po file, so no recipe change was needed.
+- Note: Swedish, German and Spanish still lack the texts added in 1.4.x (they show in English).
+
+---
+
+### 1.5.001 (2026-11-08)
+
+- Fixed: opening the fullscreen Information view (YELLOW) on a lyrics page could show the lyrics
+  text twice, the plain text overlapping the live rows. The text widget started with the static
+  lyrics text and hiding it before the widget existed did not take effect; it now starts empty and
+  is emptied as well as hidden while the live lyrics rows are shown. (Switching page and back,
+  or the windowed view, were never affected.)
+- bitbake recipe (mediaplayer3.bb): `:${PN}` override syntax, explicit python3 RDEPENDS,
+  all po/*.po compiled, __pycache__ removed, numpy as RRECOMMENDS.
+
+---
+
 ### 1.5.000 (2026-11-06) -- public release
 
 The release of the 1.4.001-1.4.012 test series (all of it device-tested on OpenViX 6.9,

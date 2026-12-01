@@ -292,7 +292,7 @@ _last_language_name = None
 # own dict, since the two screens don't otherwise depend on each
 # other and duplicating a small, stable palette is simpler than
 # introducing a cross-module dependency for it.
-RADIO_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+RADIO_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 RADIO_DEFAULT_SKIN_VARIANT = "light"
 
@@ -357,6 +357,19 @@ RADIO_SKIN_PALETTES["vintage_radio"] = {
     "selected_row_fg": "#1A1206",
 }
 
+# 1.5.009: Jukebox palette: cream panels in the chrome/neon frame, dark brown text, neon-blue active
+# tab text, blue hints -- the same look as the main screen (the pictures are resources/skins/jukebox).
+RADIO_SKIN_PALETTES["jukebox"] = {
+    "panel_background_color": "#ECC58E",
+    "list_background_color": "#DDB377",
+    "panel_text_color": "#1A1208",
+    "header_inactive_fg": "#1A1208",
+    "header_active_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
+    "selected_row_bg": "#4C270E",
+    "selected_row_fg": "#FFE3B0",
+}
+
 
 def _resolveRadioSkinVariant() -> str:
 
@@ -371,6 +384,10 @@ def _resolveRadioSkinVariant() -> str:
 def _resolveRadioResolutionTier(screen_width: int) -> str:
 
     return "hd" if screen_width >= 1000 else "sd"
+
+
+# 1.5.004: the "install SQLite support?" question is asked once per session
+_sqlite_offer_made = False
 
 
 class RadioBrowserScreen(Screen, HelpableScreen):
@@ -427,7 +444,7 @@ class RadioBrowserScreen(Screen, HelpableScreen):
         # Round 151, per direct request: see browserscreen.py's own
         # round 151 comment for the full reasoning -- same fix, same
         # scope (test_skin only).
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             scrollbar_bg = "#3A2E1A"
 
@@ -830,6 +847,20 @@ class RadioBrowserScreen(Screen, HelpableScreen):
         """
 
         self._setRealFocus(self._focus)
+
+        # 1.5.004: a receiver without python3-sqlite3 (e.g. a distribution package that does not depend
+        # on it) searches the station list slowly: offer to install it, once per session
+        global _sqlite_offer_made
+
+        if not _sqlite_offer_made and not compatibility.hasSqlite3():
+
+            _sqlite_offer_made = True
+
+            self._sqlite_offer_timer = eTimer()
+
+            self._sqlite_offer_timer.callback.append(self._offerInstallSqlite)
+
+            self._sqlite_offer_timer.start(500, True)
 
     # ------------------------------------------------------------------
 

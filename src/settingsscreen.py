@@ -207,6 +207,7 @@ from .guide_screen import GuideScreen
 from .config import cfg, config_manager
 from .internetradio_manager import internetradio_manager
 from . import background_tasks
+from . import equalizer
 from .localization import _
 from .logger import logger
 from .paths import BUTTON_ICON_PATH
@@ -220,7 +221,7 @@ from .skin import resolve_skin_asset_path, skin_manager, to_opaque_skin_color
 # background image per variant/tier -- no per-state swapping, no
 # normal/active header pair, the header is always shown in its own
 # "active" colour.
-SETTINGS_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+SETTINGS_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 SETTINGS_DEFAULT_SKIN_VARIANT = "light"
 
@@ -284,6 +285,19 @@ SETTINGS_SKIN_PALETTES["vintage_radio"] = {
     "info_label_fg": "#FFC978",
     "selected_row_bg": "#C08A45",
     "selected_row_fg": "#1A1206",
+}
+
+# 1.5.009: Jukebox palette: cream panels in the chrome/neon frame, dark brown text, neon-blue active
+# tab text, blue hints -- the same look as the main screen (the pictures are resources/skins/jukebox).
+SETTINGS_SKIN_PALETTES["jukebox"] = {
+    "panel_background_color": "#ECC58E",
+    "list_background_color": "#DDB377",
+    "panel_text_color": "#1A1208",
+    "header_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
+    "info_label_fg": "#0B4BB5",
+    "selected_row_bg": "#4C270E",
+    "selected_row_fg": "#FFE3B0",
 }
 
 
@@ -356,7 +370,7 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
         # hardcoded scrollbarBackgroundColor at all), so only the info
         # widget's own background needs the same treatment.
         info_background_attr = (
-            'transparent="1"' if self._skin_variant in ("test_skin", "vintage_radio") else f'backgroundColor="{panel_background_color}"'
+            'transparent="1"' if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else f'backgroundColor="{panel_background_color}"'
         )
 
         def rect(x, y, w, h):
@@ -513,6 +527,8 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
 
             {buttonTemplatePanel("yellow", x_yellow, 881)}
 
+            {buttonTemplatePanel("blue", x_menu, 881, 260)}
+
             {bundledIcon("ok", x_icon_ok, 881)}
 
             {bundledIcon("menu", x_icon_menu, 881)}
@@ -528,21 +544,28 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
 
             hint_bar_xml = f"""
             <widget name="hint_text_ok"
-                    {rect(72, 874, 156, 63)}
+                    {rect(72, 874, 140, 63)}
                     font="Bold;{max(10, int(21 * sx))}"
                     valign="center"
                     foregroundColor="{palette['hint_fg']}"
                     transparent="1"/>
 
             <widget name="hint_text_leftright"
-                    {rect(274, 874, 255, 63)}
+                    {rect(220, 874, 255, 63)}
                     font="Bold;{max(10, int(21 * sx))}"
                     valign="center"
                     foregroundColor="{palette['hint_fg']}"
                     transparent="1"/>
 
             <widget name="hint_text_yellow"
-                    {rect(575, 874, 378, 63)}
+                    {rect(485, 874, 310, 63)}
+                    font="Bold;{max(10, int(21 * sx))}"
+                    valign="center"
+                    foregroundColor="{palette['hint_fg']}"
+                    transparent="1"/>
+
+            <widget name="hint_text_blue"
+                    {rect(795, 874, 190, 63)}
                     font="Bold;{max(10, int(21 * sx))}"
                     valign="center"
                     foregroundColor="{palette['hint_fg']}"
@@ -592,6 +615,8 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
                     {rect(40, 138, 1590, 518)}
                     backgroundColor="{palette['list_background_color']}"
                     foregroundColor="{panel_text_color}"
+                    backgroundColorSelected="{palette['selected_row_bg']}"
+                    foregroundColorSelected="{palette['selected_row_fg']}"
                     scrollbarMode="showOnDemand"/>
 
             <widget name="info"
@@ -668,6 +693,7 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
         self["hint_text_ok"] = Label(_("OK: Edit"))
         self["hint_text_leftright"] = Label(_("LEFT/RIGHT: Change"))
         self["hint_text_yellow"] = Label(_("YELLOW: Clear Radio History"))
+        self["hint_text_blue"] = Label(_("BLUE: Equalizer"))
         # Round 190: "MENU: Save" -- MENU no longer navigates anywhere
         # (Main Menu is gone, and "open settings" from Settings itself
         # is a no-op -- see menuPressed()'s own round 190 comment), it
@@ -686,6 +712,7 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
         # screens' own round 192 comments: a skin defining a widget
         # Python never created fails outright.
         self["key_yellow"] = StaticText(_("Clear Radio History"))
+        self["key_blue"] = StaticText(_("Equalizer"))
 
         self["hint_icon_ok"] = Pixmap()
         self["hint_icon_menu"] = Pixmap()
@@ -700,6 +727,7 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
             "right": self.keyRight,
             "menu": self.menuPressed,
             "yellow": self.clearRadioHistoryPressed,
+            "blue": self.equalizerPressed,
         }
 
         # Round 132, per direct request: EPG/INFO used to show the
@@ -752,6 +780,11 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
 
         # 1.5.000: a list row that only reacts to OK ("Restore default settings")
         self._restore_element = ConfigSelection(choices=[("run", _("Press OK"))], default="run")
+
+        # 1.6.000: "Equalizer settings" opens the band editor; _eq_was_enabled detects the switch-on
+        self._eq_open_element = ConfigSelection(choices=[("run", _("Press OK"))], default="run")
+
+        self._eq_was_enabled = bool(cfg.equalizer.enabled.value)
 
         self._buildList()
 
@@ -826,6 +859,9 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
             getConfigListEntry(_("Seek step (seconds)"), cfg.playback.seek_step_seconds),
             getConfigListEntry(_("Lyrics offset step (seconds)"), cfg.playback.lyrics_offset_step_seconds),
             getConfigListEntry(_("Use ffprobe for codec info"), cfg.playback.enable_ffprobe),
+            getConfigListEntry(_("Equalizer"), cfg.equalizer.enabled),
+            getConfigListEntry(_("Equalizer settings"), self._eq_open_element),
+            getConfigListEntry(_("Equalizer audio output"), cfg.equalizer.output),
             getConfigListEntry(_("Radio default country"), cfg.radio.default_country),
             getConfigListEntry(_("Radio default language"), cfg.radio.default_language),
             getConfigListEntry(_("Radio station limit (0 = unlimited)"), cfg.radio.search_limit),
@@ -970,6 +1006,16 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
         _("fpcalc path (empty = automatic)"): _(
             "Song identification uses the fingerprint tool bundled with the plugin. Only if you have Chromaprint's "
             "fpcalc installed and want to use it instead, enter its full path; leave empty for automatic."
+        ),
+        _("Equalizer"): _(
+            "A 10-band equalizer for everything MediaPlayer3 plays. When switched on, the program checks that the "
+            "needed GStreamer packages are installed and offers to install them. Playback then runs through "
+            "MediaPlayer3's own audio pipeline (default: no)."
+        ),
+        _("Equalizer settings"): _("Opens the equalizer: choose a preset or adjust the ten frequency bands with LEFT/RIGHT."),
+        _("Equalizer audio output"): _(
+            "Which GStreamer audio sink the equalizer uses. Automatic tries ALSA first. Change it only if there is "
+            "no sound with the equalizer on."
         ),
         _("Radio time shift"): _(
             "If yes, the playing radio station is buffered on disk (in the recording folder) so you can pause and "
@@ -1225,6 +1271,14 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
 
             return
 
+        if self._isEqualizerOpenTarget():
+
+            from .equalizerscreen import EqualizerScreen
+
+            self.session.open(EqualizerScreen)
+
+            return
+
         if self._isRestoreTarget():
 
             self.session.openWithCallback(
@@ -1334,6 +1388,84 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
             logger.verbose(f"[SettingsScreen] Unable to check current entry: {error}")
 
             return False
+
+    # ------------------------------------------------------------------
+
+    def equalizerPressed(self) -> None:
+        """BLUE: open the equalizer band editor."""
+
+        from .equalizerscreen import EqualizerScreen
+
+        self.session.open(EqualizerScreen)
+
+    # ------------------------------------------------------------------
+
+    def _isEqualizerOpenTarget(self) -> bool:
+
+        try:
+            current = self["config"].getCurrent()
+            return bool(current) and len(current) > 1 and current[1] is self._eq_open_element
+        except Exception:
+            return False
+
+    # ------------------------------------------------------------------
+
+    def _checkEqualizerEnabled(self) -> None:
+        """1.6.000: when the equalizer was just switched on, verify its packages and offer to install them."""
+
+        enabled = bool(cfg.equalizer.enabled.value)
+
+        was_enabled = self._eq_was_enabled
+
+        self._eq_was_enabled = enabled
+
+        if not enabled or was_enabled:
+            return
+
+        ok, missing = equalizer.checkDependencies()
+
+        if ok:
+            return
+
+        self.session.openWithCallback(
+            self._equalizerInstallChoice,
+            MessageBox,
+            _("The equalizer needs software that is not installed yet:") + "\n" + "\n".join(missing[:4])
+            + "\n\n" + _("Install it now? This downloads packages from the receiver's feed."),
+            MessageBox.TYPE_YESNO,
+            default=True,
+        )
+
+    def _equalizerInstallChoice(self, confirmed) -> None:
+
+        if not confirmed:
+
+            self._equalizerOff()
+
+            return
+
+        ok, report = equalizer.installDependencies()
+
+        if ok:
+
+            message = _("The equalizer is ready to use.")
+
+        else:
+
+            self._equalizerOff()
+
+            message = _("The equalizer could not be enabled. If packages were installed, restart the receiver's "
+                        "GUI and try again.") + "\n\n" + report
+
+        self.session.open(MessageBox, message, MessageBox.TYPE_INFO)
+
+    def _equalizerOff(self) -> None:
+
+        cfg.equalizer.enabled.value = False
+
+        self._eq_was_enabled = False
+
+        self._buildList()
 
     # ------------------------------------------------------------------
 
@@ -1489,6 +1621,8 @@ class SettingsScreen(Screen, ConfigListScreen, HelpableScreen):
         # choice of its own; localization.py's own _() always follows
         # the receiver's own current system language directly (see
         # that file's own round 140 comment for the full reasoning).
+
+        self._checkEqualizerEnabled()
 
         if cfg.appearance.skin.value != skin_manager.getSkinName():
 

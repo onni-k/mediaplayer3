@@ -186,6 +186,10 @@ APP_LANGUAGE_TO_RADIOBROWSER_NAME = {
     "sv": "swedish",
     "de": "german",
     "es": "spanish",
+    "fr": "french",
+    "it": "italian",
+    "pt": "portuguese",
+    "pl": "polish",
 }
 
 
@@ -796,16 +800,50 @@ class InternetRadioManager:
     def getCountryNameForCode(self, code: str) -> Optional[str]:
         """1.5.000: country name (as in the station list) for an ISO country code, None when unknown."""
 
+        code = (code or "").strip().upper()
+
+        if not code:
+            return None
+
         db = self._getRadioDb()
 
-        if db is None or not code:
-            return None
+        if db is not None:
+
+            try:
+                return db.countryNameForCode(code)
+            except Exception as error:
+                self._log(f"Country lookup for '{code}' failed: {error}")
+                return None
+
+        # 1.5.004: no SQLite -> the same lookup from the JSONL station list, then from the system's
+        # ISO 3166 table (accepted only when RadioBrowser has a country of that name)
+        try:
+            with open(self._stationsJsonlPath(), encoding="utf-8") as handle:
+                for line in handle:
+                    if code not in line.upper():
+                        continue
+                    try:
+                        station = json.loads(line)
+                    except ValueError:
+                        continue
+                    if isinstance(station, dict) and str(station.get("countrycode", "")).upper() == code and station.get("country"):
+                        return str(station["country"]).strip()
+        except OSError:
+            pass
 
         try:
-            return db.countryNameForCode(code)
-        except Exception as error:
-            self._log(f"Country lookup for '{code}' failed: {error}")
-            return None
+            with open("/usr/share/zoneinfo/iso3166.tab", encoding="utf-8", errors="replace") as handle:
+                for line in handle:
+                    parts = line.rstrip("\n").split("\t")
+                    if len(parts) >= 2 and parts[0] == code:
+                        wanted = parts[1].strip().lower()
+                        for entry in self.getCountries():
+                            if str(entry.get("name", "")).lower() == wanted:
+                                return entry["name"]
+        except OSError:
+            pass
+
+        return None
 
     # ------------------------------------------------------------------
 

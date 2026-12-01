@@ -543,6 +543,10 @@ cfg.appearance.skin = ConfigSelection(
         # palette dicts in every screen. Editing Test Skin further
         # from here on has no effect on this one, and vice versa.
         ("vintage_radio", "Vintage Radio"),
+        # 1.5.008: "Jukebox" -- an independent, frozen copy of Test Skin's jukebox design (main screen with the
+        # cream/chrome/neon jukebox background; the other screens still carry Test Skin's pictures). Own bundled
+        # resources/skins/jukebox/ tree and palette copies in every screen, like Vintage Radio.
+        ("jukebox", "Jukebox"),
         # Round 164 added "System Skin" here -- an experimental skin
         # whose hint bar colours adapted to the active Enigma2 skin,
         # via enigma_skin.py's own skin_adapter. Round 208, per direct
@@ -743,6 +747,48 @@ cfg.radio.use_exteplayer3 = ConfigYesNoLocalized(
 # Round 244 (1.3.006): radio timeshift -- the playing station is
 # buffered on disk so it can be paused and rewound. The buffer lives in
 # a hidden ".timeshift" folder inside the recording folder.
+# 1.6.000: equalizer (see equalizer.py). When enabled (and GStreamer's equalizer is installed) playback goes through
+# MediaPlayer3's own GStreamer pipeline with a 10-band equalizer instead of Enigma2's own service.
+cfg.equalizer = ConfigSubsection()
+
+cfg.equalizer.enabled = ConfigYesNoLocalized(default=False)
+
+cfg.equalizer.preset = ConfigSelection(
+    default="flat",
+    choices=[
+        ("flat", "Flat"),
+        ("bass", "Bass boost"),
+        ("treble", "Treble boost"),
+        ("vocal", "Vocal"),
+        ("rock", "Rock"),
+        ("pop", "Pop"),
+        ("jazz", "Jazz"),
+        ("classical", "Classical"),
+        ("loudness", "Loudness"),
+        ("custom", "Custom"),
+        ("saved", "Custom (saved)"),
+    ],
+)
+
+# 1.5.014: the gains saved with GREEN in the equalizer editor ("Custom (saved)" preset), "g0,g1,...,g9"
+cfg.equalizer.saved = ConfigText(default="", fixed_size=False)
+
+cfg.equalizer.output = ConfigSelection(
+    default="auto",
+    choices=[
+        ("auto", "Automatic"),
+        ("alsasink", "ALSA"),
+        ("dvbaudiosink", "DVB audio sink"),
+        ("autoaudiosink", "GStreamer default"),
+    ],
+)
+
+# gain per band in dB (29 Hz ... 15 kHz)
+cfg.equalizer.bands = ConfigSubsection()
+
+for _eq_index in range(10):
+    setattr(cfg.equalizer.bands, f"band{_eq_index}", ConfigInteger(default=0, limits=(-12, 12)))
+
 cfg.radio.timeshift = ConfigYesNoLocalized(
     default=True
 )
@@ -939,6 +985,20 @@ _ENTRIES: Dict[str, Any] = {
     "radio.auto_resume_on_select": cfg.radio.auto_resume_on_select,
     "radio.use_exteplayer3": cfg.radio.use_exteplayer3,
     "radio.timeshift": cfg.radio.timeshift,
+    "equalizer.enabled": cfg.equalizer.enabled,
+    "equalizer.preset": cfg.equalizer.preset,
+    "equalizer.saved": cfg.equalizer.saved,
+    "equalizer.output": cfg.equalizer.output,
+    "equalizer.band0": cfg.equalizer.bands.band0,
+    "equalizer.band1": cfg.equalizer.bands.band1,
+    "equalizer.band2": cfg.equalizer.bands.band2,
+    "equalizer.band3": cfg.equalizer.bands.band3,
+    "equalizer.band4": cfg.equalizer.bands.band4,
+    "equalizer.band5": cfg.equalizer.bands.band5,
+    "equalizer.band6": cfg.equalizer.bands.band6,
+    "equalizer.band7": cfg.equalizer.bands.band7,
+    "equalizer.band8": cfg.equalizer.bands.band8,
+    "equalizer.band9": cfg.equalizer.bands.band9,
     "recognition.acoustid_key": cfg.recognition.acoustid_key,
     "recognition.acoustid_user_key": cfg.recognition.acoustid_user_key,
     "recognition.fpcalc_path": cfg.recognition.fpcalc_path,

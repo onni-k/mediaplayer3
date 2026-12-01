@@ -482,7 +482,7 @@ _COVER_ART_NOT_YET_CHECKED = object()
 # This dict only covers what MainScreen's own background image
 # generation needs -- text-widget colours below reuse the same keys
 # directly rather than duplicating a second, separate colour set.
-MAINSCREEN_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+MAINSCREEN_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 MAINSCREEN_DEFAULT_SKIN_VARIANT = "light"
 
@@ -520,30 +520,14 @@ MAINSCREEN_SKIN_PALETTES = {
 # since this is a reference to the same dict, not a copy of it.
 
 MAINSCREEN_SKIN_PALETTES["test_skin"] = {
-    # Round 113, per direct request (a real device screenshot showed
-    # every text widget sitting on an opaque dark-blue block that hid
-    # the vintage-radio background entirely): "#FF000000" is
-    # Enigma2's own fully-TRANSPARENT value, not black -- this engine
-    # inverts the usual ARGB convention (00 = opaque, FF =
-    # transparent), see to_opaque_skin_color()'s own docstring. Note
-    # _buildSkin() passes panel_background_color through
-    # to_opaque_skin_color(), which would force alpha back to "00"
-    # (opaque) -- so this variant is special-cased there instead of
-    # relying on the value here alone.
+    # 1.5.005: Test Skin now carries the "jukebox" design (cream panels in a chrome/neon jukebox
+    # frame): dark text on the panels, neon-blue branding and clock, blue hint text. (The earlier
+    # amber vintage-radio values live on, unchanged, in the "vintage_radio" palette below.)
     "panel_background_color": "#FF000000",
-    # Amber/brass text tones sampled from the user's own reference
-    # image (old_radio_theme_test.png) rather than reusing Dark's own
-    # near-white values, which read as harsh and out-of-period against
-    # a warm wood/glass background.
-    "panel_text_color": "#E8A24C",
-    "header_inactive_fg": "#C08A45",
-    "header_active_fg": "#FFC978",
-    # Round 141, per direct request (test_skin's own footer hint bar,
-    # matching Light/Dark's round 126 own addition): a brighter amber
-    # than panel_text_color, for readable contrast against the new
-    # footer bar's own dark background overlay (see _buildSkin()'s own
-    # test_skin hint_bar_xml block).
-    "hint_fg": "#FFC978",
+    "panel_text_color": "#1A1208",
+    "header_inactive_fg": "#1A1208",
+    "header_active_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
 }
 
 # Round 155, per direct request: a genuinely independent copy of
@@ -559,6 +543,8 @@ MAINSCREEN_SKIN_PALETTES["vintage_radio"] = {
     "header_active_fg": "#FFC978",
     "hint_fg": "#FFC978",
 }
+
+MAINSCREEN_SKIN_PALETTES["jukebox"] = dict(MAINSCREEN_SKIN_PALETTES["test_skin"])  # 1.5.008: independent copy of the Test Skin palette
 
 # Round 208, per direct request ("kun molemmat toimii, niin voidaan
 # poistaa system skin" -- once Light's and Dark's own two-row hint
@@ -775,7 +761,7 @@ class MainScreen(Screen, HelpableScreen):
         # force alpha to "00" (opaque) -- so its own palette value is
         # passed straight through instead, bypassing that conversion.
         # Every other variant keeps the existing behaviour exactly.
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             panel_background_color = palette["panel_background_color"]
 
@@ -806,7 +792,7 @@ class MainScreen(Screen, HelpableScreen):
         # colour value; Light/Dark keep their own real backgroundColor
         # exactly as before (both already confirmed correct on real
         # devices, untouched by this change).
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             panel_background_attr = 'transparent="1"'
 
@@ -825,7 +811,7 @@ class MainScreen(Screen, HelpableScreen):
         # centre gap (877 to 931) as Light/Dark; only their OUTER
         # edges move inward. Light/Dark keep their own existing
         # numbers exactly.
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             pl_title_rect, pl_list_rect = (252, 490, 610, 64), (200, 560, 677, 428)
             in_title_rect, in_content_rect = (946, 490, 610, 64), (931, 560, 677, 428)
@@ -907,7 +893,7 @@ class MainScreen(Screen, HelpableScreen):
         # their own existing 18 exactly -- their background images
         # have a different top-edge geometry, and both are already
         # confirmed correct on a real device.
-        header_y = 40 if self._skin_variant in ("test_skin", "vintage_radio") else 18
+        header_y = 40 if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else 18
 
         # Round 143, per direct request/device confirmation: paired
         # with mainscreen.py's own __init__ setting a matching smaller
@@ -921,7 +907,7 @@ class MainScreen(Screen, HelpableScreen):
         # Enigma2's own real line-height metrics for this font/size
         # combination, so worth confirming on the next device test
         # rather than assumed exact.
-        info_content_font_size = 32 if self._skin_variant in ("test_skin", "vintage_radio") else 28
+        info_content_font_size = 32 if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else 28
 
         # Round 116, per direct request (fine-tuning against the
         # vintage-radio reference image, now that the tube/knob
@@ -929,7 +915,7 @@ class MainScreen(Screen, HelpableScreen):
         # elements shift position for test_skin only. Each is a
         # small, independent nudge -- none change Light/Dark, whose
         # own numbers stay exactly as literals below.
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             # Round 118, per direct request (another photo): meta
             # (artist/album) and status ("Playing: ...") both move
@@ -1055,9 +1041,46 @@ class MainScreen(Screen, HelpableScreen):
             selection_attr = ""
             test_skin_lyrics_rows = None
 
+        # 1.5.005/6: jukebox layout of the Test Skin (the Player title and the clock plate sit in the black corners, outside the arcs). Coordinates are read from the 1808x1024 design of the
+        # background picture; jr() converts them to this screen's 1808x1017 design space.
+        app_branding_rect = (604, header_y, 600, 64)
+        banner_rect = (clock_rect[0] - 296, header_y, 292, 64)
+        queue_rect = (36, 415, 1734, 35)
+        clock_halign = "right"
+        progress_fg_override = None
+
+        if self._skin_variant in ("test_skin", "jukebox"):
+
+            def jr(x, y, w, h):
+                return (x, int(y * 1017 / 1024), w, int(h * 1017 / 1024))
+
+            cover_rect = jr(274, 178, 210, 210)
+            meta_rect = jr(520, 168, 1040, 100)
+            media_rect = jr(520, 308, 1040, 52)
+            status_rect = jr(520, 360, 1040, 34)
+            elapsed_rect = jr(236, 436, 128, 40)
+            remaining_rect = jr(1448, 436, 128, 40)
+            progress_rect = jr(368, 434, 1086, 22)
+            queue_rect = jr(368, 464, 1086, 32)
+            clock_rect = jr(1642, 10, 144, 46)
+            clock_halign = "center"
+            player_title_rect = jr(24, 10, 170, 46)
+            app_branding_rect = jr(640, 54, 518, 68)
+            banner_rect = jr(1010, 168, 316, 40)
+            pl_title_rect = jr(288, 534, 540, 44)
+            in_title_rect = jr(1002, 534, 580, 44)
+            pl_list_rect = jr(240, 586, 592, 268)
+            in_content_rect = jr(962, 586, 606, 272)
+            selection_attr = 'backgroundColorSelected="#4C270E" foregroundColorSelected="#FFE3B0"'  # 1.5.011: same dark selection bar as the other windows
+            progress_fg_override = ("#1A1208", "#8E8E8E")
+
         selection_background_color = to_opaque_skin_color(skin_manager.getColor("selection_background", "#0056B3"))
         progress_color = skin_manager.getColor("progress", "#E6E6E6")
         progress_track_color = to_opaque_skin_color(skin_manager.getColor("accent", "#4C4449"))
+
+        if progress_fg_override:
+
+            progress_color, progress_track_color = progress_fg_override
         font_family = skin_manager.getFont("Regular")
 
         # Round 93, per direct request -- stashed so
@@ -1241,51 +1264,32 @@ class MainScreen(Screen, HelpableScreen):
         # config.py.
         show_hint_text = config_manager.get("ui.show_hint_text_row", True)
 
-        if self._skin_variant == "test_skin":
+        if self._skin_variant in ("test_skin", "jukebox"):
 
-            hint_bar_xml = f"""
-            <widget name="hint_text_ok"
-                    {rect(150, 875, 170, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
+            # 1.5.005: jukebox hint bar -- five cream boxes (see the background picture): hint text on the
+            # first row, colour-button icon (drawn into the picture) + its label on the second row; the
+            # key icons in the last box are part of the picture too.
+            def jh(x, y, w, h, name, align):
+                y, h = int(y * 1017 / 1024), int(h * 1017 / 1024)
+                return (
+                    f'<widget name="{name}" {rect(x, y, w, h)} '
+                    f'font="Bold;{max(10, int(20 * sx))}" halign="{align}" valign="center" noWrap="1" '
+                    f'foregroundColor="{palette["hint_fg"]}" transparent="1"/>'
+                )
 
-            <widget name="hint_text_blue"
-                    {rect(355, 875, 290, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
-
-            <widget name="hint_text_menu"
-                    {rect(640, 875, 200, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
-
-            <widget name="hint_text_info"
-                    {rect(990, 875, 300, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
-
-            <widget name="hint_text_help"
-                    {rect(1285, 875, 170, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
-
-            <widget name="hint_text_exit"
-                    {rect(1490, 875, 195, 45)}
-                    font="Bold;{max(10, int(19 * sx))}"
-                    valign="center"
-                    foregroundColor="{palette['hint_fg']}"
-                    transparent="1"/>
-            """
+            hint_bar_xml = "\n".join((
+                *((
+                    jh(186, 912, 218, 36, "hint_text_ok", "center"),
+                    jh(424, 912, 236, 36, "hint_text_menu", "center"),
+                    jh(680, 912, 342, 36, "hint_text_info", "center"),
+                    jh(1044, 912, 240, 36, "hint_text_help", "center"),
+                    jh(1304, 912, 316, 36, "hint_text_exit", "center"),
+                ) if show_hint_text else ()),
+                jh(272, 950, 134, 36, "hint_color_red", "left"),
+                jh(518, 950, 140, 36, "hint_color_green", "left"),
+                jh(788, 950, 232, 36, "hint_color_yellow", "left"),
+                jh(1156, 950, 128, 36, "hint_text_blue", "left"),
+            ))
 
         elif self._skin_variant == "vintage_radio":
 
@@ -1356,7 +1360,7 @@ class MainScreen(Screen, HelpableScreen):
                     transparent="1"/>
 
             <widget name="hint_text_menu"
-                    {rect(640, 862, 200, 40)}
+                    {rect(575, 862, 300, 40)}
                     font="Bold;{max(10, int(23 * sx))}"
                     valign="center"
                     foregroundColor="{palette['hint_fg']}"
@@ -1384,6 +1388,8 @@ class MainScreen(Screen, HelpableScreen):
                     transparent="1"/>
             """ if show_hint_text else ""
 
+            # 1.5.003: MENU text and the GREEN icon+label moved 65px left and widened, the YELLOW label
+            # widened (longer translations such as "Impostazioni" / "Info a schermo intero" wrapped to two rows)
             hint_bar_xml = f"""
             {hint_text_row_xml_vr}
 
@@ -1395,9 +1401,9 @@ class MainScreen(Screen, HelpableScreen):
                     foregroundColor="#FF4444"
                     transparent="1"/>
 
-            {fixedColorIcon("green", 640, icon_y_vr)}
+            {fixedColorIcon("green", 575, icon_y_vr)}
             <widget name="hint_color_green"
-                    {rect(640 + icon_size_vr + 2, text_y_vr, 220, 42)}
+                    {rect(575 + icon_size_vr + 2, text_y_vr, 240, 42)}
                     font="Bold;{max(10, int(23 * sx))}"
                     valign="center"
                     foregroundColor="#44DD44"
@@ -1405,7 +1411,7 @@ class MainScreen(Screen, HelpableScreen):
 
             {fixedColorIcon("yellow", 990, icon_y_vr)}
             <widget name="hint_color_yellow"
-                    {rect(990 + icon_size_vr + 2, text_y_vr, 220, 42)}
+                    {rect(990 + icon_size_vr + 2, text_y_vr, 420, 42)}
                     font="Bold;{max(10, int(23 * sx))}"
                     valign="center"
                     foregroundColor="#DDDD44"
@@ -2033,7 +2039,7 @@ class MainScreen(Screen, HelpableScreen):
                  aktiivisuutta, kuten nyt Soitin-teksti". -->
 
             <widget name="app_branding_normal"
-                    {rect(604, header_y, 600, 64)}
+                    {rect(*app_branding_rect)}
                     font="Bold;{max(10, int(36 * sx))}"
                     halign="center"
                     valign="center"
@@ -2041,7 +2047,7 @@ class MainScreen(Screen, HelpableScreen):
                     transparent="1"/>
 
             <widget name="app_branding_active"
-                    {rect(604, header_y, 600, 64)}
+                    {rect(*app_branding_rect)}
                     font="Bold;{max(10, int(36 * sx))}"
                     halign="center"
                     valign="center"
@@ -2049,7 +2055,7 @@ class MainScreen(Screen, HelpableScreen):
                     transparent="1"/>
 
             <widget name="task_banner"
-                    {rect(clock_rect[0] - 296, header_y, 292, 64)}
+                    {rect(*banner_rect)}
                     font="Bold;{max(10, int(24 * sx))}"
                     halign="right"
                     valign="center"
@@ -2059,7 +2065,7 @@ class MainScreen(Screen, HelpableScreen):
             <widget name="clock_normal"
                     {rect(*clock_rect)}
                     font="Bold;{max(10, int(32 * sx))}"
-                    halign="right"
+                    halign="{clock_halign}"
                     valign="center"
                     foregroundColor="{palette['header_inactive_fg']}"
                     transparent="1"/>
@@ -2067,7 +2073,7 @@ class MainScreen(Screen, HelpableScreen):
             <widget name="clock_active"
                     {rect(*clock_rect)}
                     font="Bold;{max(10, int(32 * sx))}"
-                    halign="right"
+                    halign="{clock_halign}"
                     valign="center"
                     foregroundColor="{palette['header_active_fg']}"
                     transparent="1"/>
@@ -2127,7 +2133,7 @@ class MainScreen(Screen, HelpableScreen):
                     foregroundColor="{panel_text_color}"/>
 
             <widget name="queueposition"
-                    {rect(36, 415, 1734, 35)}
+                    {rect(*queue_rect)}
                     {font(24)}
                     halign="center"
                     valign="center"
@@ -2350,7 +2356,7 @@ class MainScreen(Screen, HelpableScreen):
         # matching info_content font-size increase below -- both
         # numbers computed together (6 lines * ~44px each ≈ 266px,
         # comfortably inside 293px) rather than picked independently.
-        visible_lines = 6 if self._skin_variant in ("test_skin", "vintage_radio") else DEFAULT_VISIBLE_LINES
+        visible_lines = 6 if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else DEFAULT_VISIBLE_LINES
 
         self._information_panel = InformationPanel(visible_lines=visible_lines)
 
@@ -2568,7 +2574,7 @@ class MainScreen(Screen, HelpableScreen):
         # to be conditional on which variant is actually asking for
         # it, not a single fixed string shared by both.
         blue_hint_text = (
-            _("Info") if self._skin_variant == "vintage_radio" else _("BLUE: Info")
+            _("Info") if self._skin_variant in ("vintage_radio", "test_skin", "jukebox") else _("BLUE: Info")
         )
 
         # Round 126: MainScreen's own hint bar -- created unconditionally
@@ -2612,7 +2618,7 @@ class MainScreen(Screen, HelpableScreen):
         # Remove choice (see redPressed()'s own round 201 comment), so
         # neither label above still described what its button actually
         # does.
-        if self._skin_variant == "vintage_radio":
+        if self._skin_variant in ("vintage_radio", "test_skin", "jukebox"):
 
             self["hint_color_red"] = Label(_("Playlist"))
             self["hint_color_green"] = Label(_("Source"))
@@ -4703,7 +4709,7 @@ class MainScreen(Screen, HelpableScreen):
 
             self["key_yellow"].setText(word)
 
-            if self._skin_variant == "vintage_radio":
+            if self._skin_variant in ("vintage_radio", "test_skin", "jukebox"):
 
                 self["hint_color_yellow"].setText(word)
 
@@ -6902,7 +6908,9 @@ class MainScreen(Screen, HelpableScreen):
         docstring for why.
         """
 
-        if self._playback.isPlayingStream() or self._last_radio_station is not None:
+        # 1.5.016: only the CURRENT media decides. The old "or self._last_radio_station is not None" made STOP then
+        # PLAY restart the last radio station after local music or a podcast had been played in between.
+        if self._playback.isPlayingStream():
 
             if self._last_radio_station is None:
                 return

@@ -2,7 +2,7 @@
 
 # Radio time shift, HLS recording and song identification
 
-Version: 1.5.000
+Version: 1.6.000
 
 Status: implemented and device tested (OpenViX, OpenPLI, OpenATV, OpenBH)
 

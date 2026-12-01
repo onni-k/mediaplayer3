@@ -69,6 +69,7 @@ import time
 
 from typing import Optional
 
+from . import equalizer
 from .compatibility import compatibility
 from .logger import logger
 
@@ -88,6 +89,9 @@ class ServiceController:
     # ------------------------------------------------------------------
     # Constants
     # ------------------------------------------------------------------
+
+    # placeholder returned by getCurrentService() while the equalizer pipeline plays (1.6.000)
+    _ENGINE_SERVICE = object()
 
     STATE_STOPPED = "STOPPED"
     STATE_PLAYING = "PLAYING"
@@ -122,6 +126,10 @@ class ServiceController:
         self._took_over_playback = False
 
         self._playback_state = self.STATE_STOPPED
+
+        # 1.6.000: True while playback runs through the equalizer's own GStreamer pipeline (equalizer.py)
+        # instead of an Enigma2 service.
+        self._engine_active = False
 
         self._last_error: Optional[str] = None
 
@@ -214,6 +222,14 @@ class ServiceController:
         # below succeeds.
         #
         self._capturePreviousService()
+
+        # 1.6.000: equalizer path -- own GStreamer pipeline; falls back to the Enigma2 service below if it fails.
+        if equalizer.shouldUse():
+
+            if self._playEqualizer(filename):
+                return True
+
+            self._log("Equalizer playback failed, falling back to the Enigma2 service.")
 
         # Round 123, per direct request ("onko edellisen kappaleen
         # lopetuksessa jotain, jolla voidaan huolehtia... ettei
@@ -349,6 +365,15 @@ class ServiceController:
 
         self._log("Pause requested.")
 
+        if self._engine_active:
+
+            if not equalizer.getEngine().pause():
+                return False
+
+            self._playback_state = self.STATE_PAUSED
+
+            return True
+
         navigation = compatibility.getNavigationInstance()
 
         if navigation is not None:
@@ -391,6 +416,15 @@ class ServiceController:
             return False
 
         self._log("Resume requested.")
+
+        if self._engine_active:
+
+            if not equalizer.getEngine().resume():
+                return False
+
+            self._playback_state = self.STATE_PLAYING
+
+            return True
 
         navigation = compatibility.getNavigationInstance()
 
@@ -462,6 +496,9 @@ class ServiceController:
         if not self.isServiceRunning():
             return None, None
 
+        if self._engine_active:
+            return equalizer.getEngine().getPosition()
+
         return compatibility.getPlaybackPosition()
 
     # ------------------------------------------------------------------
@@ -485,6 +522,9 @@ class ServiceController:
                 "channels": "Unknown",
             }
 
+        if self._engine_active:
+            return equalizer.getEngine().getStreamInfo()
+
         return compatibility.getStreamInfo()
 
     # ------------------------------------------------------------------
@@ -502,6 +542,9 @@ class ServiceController:
         if not self.isServiceRunning():
             return False
 
+        if self._engine_active:
+            return equalizer.getEngine().seekRelative(offset_seconds)
+
         return compatibility.seekRelative(offset_seconds)
 
     # ------------------------------------------------------------------
@@ -518,12 +561,73 @@ class ServiceController:
         if not self.isServiceRunning():
             return False
 
+        if self._engine_active:
+            return equalizer.getEngine().seekTo(position_seconds)
+
         return compatibility.seekTo(position_seconds)
 
 # End of Part 2
     # ------------------------------------------------------------------
     # Internal Service Methods
     # ------------------------------------------------------------------
+
+    def _playEqualizer(self, filename: str) -> bool:
+        """Play through the equalizer's own GStreamer pipeline (1.6.000). Returns False to fall back."""
+
+        first_takeover = not self._engine_active
+
+        if self._current_service is not None and not self._engine_active:
+
+            self._stopService()
+
+        if first_takeover:
+
+            # Free the box's audio device from the TV channel / Enigma2 service before our own pipeline opens it.
+            navigation = compatibility.getNavigationInstance()
+
+            if navigation is not None:
+
+                try:
+                    navigation.stopService()
+
+                except Exception as error:
+
+                    self._log(f"Error while stopping the current service for the equalizer: {error}")
+
+            time.sleep(0.2)
+
+        try:
+            started = equalizer.getEngine().play(filename)
+
+        except Exception as error:
+
+            self._log(f"Equalizer engine error: {error}")
+
+            started = False
+
+        if not started:
+
+            self._engine_active = False
+
+            return False
+
+        self._engine_active = True
+        self._current_service = self._ENGINE_SERVICE
+        self._service_reference = None
+        self._took_over_playback = True
+        self._playback_state = self.STATE_PLAYING
+
+        self._log("Equalizer playback started.")
+
+        return True
+
+    def pollEnded(self) -> bool:
+        """True once when the equalizer pipeline reached the end of the current track."""
+
+        if not self._engine_active:
+            return False
+
+        return equalizer.getEngine().hasEnded()
 
     def _createServiceReference(self, filename: str, use_exteplayer3: bool = False) -> bool:
         """
@@ -599,6 +703,23 @@ class ServiceController:
         Only ever stop when self._current_service shows we are the
         ones who started it.
         """
+
+        if self._engine_active:
+
+            self._log("Stopping equalizer playback.")
+
+            try:
+                equalizer.getEngine().stop()
+
+            except Exception as error:
+
+                self._log(f"Error while stopping equalizer playback: {error}")
+
+            self._engine_active = False
+            self._current_service = None
+            self._service_reference = None
+
+            return True
 
         if self._current_service is None:
 

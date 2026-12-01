@@ -1,0 +1,2206 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Ready"
+msgstr "Pronto"
+
+msgid "No media selected"
+msgstr "Nessun supporto selezionato"
+
+msgid "Unknown Artist"
+msgstr "Artista sconosciuto"
+
+msgid "Unknown Album"
+msgstr "Album sconosciuto"
+
+msgid "Unknown"
+msgstr "Sconosciuto"
+
+msgid "Playback failed"
+msgstr "Riproduzione non riuscita"
+
+msgid "Seek failed"
+msgstr "Spostamento non riuscito"
+
+msgid "No next track"
+msgstr "Nessun brano successivo"
+
+msgid "Already at first track"
+msgstr "Già al primo brano"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Playback Information"
+msgstr "Informazioni di riproduzione"
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Developer Tools"
+msgstr "Strumenti per sviluppatori"
+
+msgid "About"
+msgstr "Informazioni"
+
+msgid "Exit"
+msgstr "Esci"
+
+msgid "General"
+msgstr "Generale"
+
+msgid "Playback"
+msgstr "Riproduzione"
+
+msgid "Logging"
+msgstr "Registro"
+
+msgid "Developer"
+msgstr "Sviluppatore"
+
+msgid "User Interface"
+msgstr "Interfaccia utente"
+
+msgid "OK: Select   MENU/EXIT: Close"
+msgstr "OK: Seleziona   MENU/EXIT: Chiudi"
+
+msgid "Select a file to play"
+msgstr "Seleziona un file da riprodurre"
+
+msgid "Track"
+msgstr "Brano"
+
+msgid "Pause failed"
+msgstr "Pausa non riuscita"
+
+msgid "Stop failed"
+msgstr "Arresto non riuscito"
+
+msgid "Resume failed"
+msgstr "Ripresa non riuscita"
+
+msgid ""
+"Browse to the desired directory, then press GREEN to set it as the startup "
+"directory"
+msgstr ""
+"Vai alla cartella desiderata, poi premi VERDE per impostarla come cartella "
+"di avvio"
+
+msgid "Playlists"
+msgstr "Playlist"
+
+msgid "Internet Radio"
+msgstr "Radio Internet"
+
+msgid "Tracks"
+msgstr "Brani"
+
+msgid "Stations"
+msgstr "Stazioni"
+
+msgid "Region"
+msgstr "Regione"
+
+msgid "Delete"
+msgstr "Elimina"
+
+msgid "Exported"
+msgstr "Esportato"
+
+msgid "Create New"
+msgstr "Crea nuova"
+
+msgid "Playlist already exists"
+msgstr "La playlist esiste già"
+
+msgid "Create playlist"
+msgstr "Crea playlist"
+
+msgid "Empty Playlist"
+msgstr "Playlist vuota"
+
+msgid "New playlist name"
+msgstr "Nome della nuova playlist"
+
+msgid "New favorite list name"
+msgstr "Nome della nuova lista dei preferiti"
+
+msgid "Select playlist"
+msgstr "Seleziona playlist"
+
+msgid "Select favorite list"
+msgstr "Seleziona lista dei preferiti"
+
+msgid "Search stations by name"
+msgstr "Cerca stazioni per nome"
+
+msgid "Codec"
+msgstr "Codec"
+
+msgid "Bitrate"
+msgstr "Bitrate"
+
+msgid "Country"
+msgstr "Paese"
+
+msgid "Language"
+msgstr "Lingua"
+
+msgid "Tags"
+msgstr "Tag"
+
+msgid "Homepage"
+msgstr "Sito web"
+
+msgid "Any"
+msgstr "Qualsiasi"
+
+msgid "Path"
+msgstr "Percorso"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Radio"
+msgstr "Radio"
+
+msgid "Cancel"
+msgstr "Annulla"
+
+msgid "Information"
+msgstr "Informazioni"
+
+msgid "Play"
+msgstr "Riproduci"
+
+msgid "Remove from Playlist"
+msgstr "Rimuovi dalla playlist"
+
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Options   MENU: Menu   EXIT: Back"
+msgstr ""
+"SINISTRA/DESTRA: Pannello   SU/GIÙ: Sposta   OK: Opzioni   MENU: Menu   "
+"EXIT: Indietro"
+
+msgid "Local Music"
+msgstr "Musica locale"
+
+msgid "What would you like to open?"
+msgstr "Cosa vuoi aprire?"
+
+msgid "Searching for stations, please wait..."
+msgstr "Ricerca delle stazioni, attendere..."
+
+msgid "Found {0} stations"
+msgstr "Trovate {0} stazioni"
+
+msgid "Found {0}/{1} stations"
+msgstr "Trovate {0}/{1} stazioni"
+
+msgid "Add all files from directory"
+msgstr "Aggiungi tutti i file della cartella"
+
+msgid "Add entire directory to playlist"
+msgstr "Aggiungi l'intera cartella alla playlist"
+
+msgid "Add this file"
+msgstr "Aggiungi questo file"
+
+msgid "Add this file and remaining files in directory"
+msgstr "Aggiungi questo file e i file successivi della cartella"
+
+msgid "Add to Favorites"
+msgstr "Aggiungi ai preferiti"
+
+msgid "Add to playlist"
+msgstr "Aggiungi alla playlist"
+
+msgid "Added %d tracks to playlist: %s"
+msgstr "Aggiunti %d brani alla playlist: %s"
+
+msgid "Added to playlist: %s"
+msgstr "Aggiunto alla playlist: %s"
+
+msgid "Album"
+msgstr "Album"
+
+msgid "Albums"
+msgstr "Album"
+
+msgid "Already subscribed"
+msgstr "Già iscritto"
+
+msgid "Artist"
+msgstr "Artista"
+
+msgid "Artists"
+msgstr "Artisti"
+
+msgid "Available Podcasts"
+msgstr "Podcast disponibili"
+
+msgid "Back"
+msgstr "Indietro"
+
+msgid "Browse to the desired directory, then press GREEN to set it as the {0}"
+msgstr "Vai alla cartella desiderata, poi premi VERDE per impostarla come {0}"
+
+msgid "Channels"
+msgstr "Canali"
+
+msgid "Clear Internet Radio listening history?"
+msgstr "Cancellare la cronologia di ascolto della radio Internet?"
+
+msgid "Composer"
+msgstr "Compositore"
+
+msgid "Create Favorite List"
+msgstr "Crea lista dei preferiti"
+
+msgid "Create new playlist..."
+msgstr "Crea nuova playlist..."
+
+msgid "Directories"
+msgstr "Cartelle"
+
+msgid "Directory not available."
+msgstr "Cartella non disponibile."
+
+msgid "Episodes"
+msgstr "Episodi"
+
+msgid "Export"
+msgstr "Esporta"
+
+msgid "Files"
+msgstr "File"
+
+msgid "Genre"
+msgstr "Genere"
+
+msgid "History"
+msgstr "Cronologia"
+
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   CH+/CH-: Page   OK: Options   INFO: "
+"Search   MENU: Menu   EXIT: Back"
+msgstr ""
+"SINISTRA/DESTRA: Pannello   SU/GIÙ: Sposta   CH+/CH-: Pagina   OK: Opzioni"
+"   INFO: Cerca   MENU: Menu   EXIT: Indietro"
+
+msgid ""
+"LEFT/RIGHT: Panel   UP/DOWN: Move   OK: Play   INFO: Search   MENU: Menu   "
+"EXIT: Back"
+msgstr ""
+"SINISTRA/DESTRA: Pannello   SU/GIÙ: Sposta   OK: Riproduci   INFO: Cerca   "
+"MENU: Menu   EXIT: Indietro"
+
+msgid "Loading library, please wait..."
+msgstr "Caricamento della libreria, attendere..."
+
+msgid "Lyrics not available."
+msgstr "Testi non disponibili."
+
+msgid "Main Menu"
+msgstr "Menu principale"
+
+msgid ""
+"MediaPlayer3 could not start:\n"
+"%s"
+msgstr ""
+"MediaPlayer3 non è stato avviato:\n"
+"%s"
+
+msgid "Metadata"
+msgstr "Metadati"
+
+msgid "Move Down"
+msgstr "Sposta giù"
+
+msgid "Move Up"
+msgstr "Sposta su"
+
+msgid "Move down"
+msgstr "Sposta giù"
+
+msgid "Move up"
+msgstr "Sposta su"
+
+msgid "Music Library"
+msgstr "Libreria musicale"
+
+msgid "Music Library directory"
+msgstr "Cartella della libreria musicale"
+
+msgid "No information available."
+msgstr "Nessuna informazione disponibile."
+
+msgid ""
+"No music library available.\n"
+"\n"
+"Use Library Update from the menu\n"
+"after adding music files."
+msgstr ""
+"Nessuna libreria musicale disponibile.\n"
+"\n"
+"Usa Aggiorna libreria dal menu\n"
+"dopo aver aggiunto file musicali."
+
+msgid "No playable files found."
+msgstr "Nessun file riproducibile trovato."
+
+msgid "No playlist selected."
+msgstr "Nessuna playlist selezionata."
+
+msgid "No podcasts found for \"%s\"."
+msgstr "Nessun podcast trovato per \"%s\"."
+
+msgid "Nothing was added."
+msgstr "Non è stato aggiunto nulla."
+
+msgid "Now"
+msgstr "Adesso"
+
+msgid "Now Playing"
+msgstr "In riproduzione"
+
+msgid "Now playing information not available."
+msgstr "Informazioni sulla riproduzione non disponibili."
+
+msgid "Open directory"
+msgstr "Apri cartella"
+
+msgid "Open podcast"
+msgstr "Apri podcast"
+
+msgid "Player"
+msgstr "Player"
+
+msgid "Playlist"
+msgstr "Playlist"
+
+msgid "Playlist: %s"
+msgstr "Playlist: %s"
+
+msgid "Podcast"
+msgstr "Podcast"
+
+msgid "Radio EPG"
+msgstr "EPG radio"
+
+msgid "Refresh"
+msgstr "Aggiorna"
+
+msgid "Refresh failed -- keeping previous information."
+msgstr ""
+"Aggiornamento non riuscito -- le informazioni precedenti vengono mantenute."
+
+msgid "Refreshing..."
+msgstr "Aggiornamento..."
+
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgid "Rename"
+msgstr "Rinomina"
+
+msgid "Resume"
+msgstr "Riprendi"
+
+msgid "Sample rate"
+msgstr "Frequenza di campionamento"
+
+msgid "Search podcasts"
+msgstr "Cerca podcast"
+
+msgid "Search the music library"
+msgstr "Cerca nella libreria musicale"
+
+msgid "Search: %s"
+msgstr "Ricerca: %s"
+
+msgid "Search: {0} ({1} results)"
+msgstr "Ricerca: {0} ({1} risultati)"
+
+msgid "Searching..."
+msgstr "Ricerca..."
+
+msgid "Source"
+msgstr "Sorgente"
+
+msgid "Startup directory"
+msgstr "Cartella di avvio"
+
+msgid "Station"
+msgstr "Stazione"
+
+msgid "Station Information"
+msgstr "Informazioni sulla stazione"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Subscribe"
+msgstr "Iscriviti"
+
+msgid "Subscribed Podcasts"
+msgstr "Podcast seguiti"
+
+msgid "This episode has no playable audio."
+msgstr "Questo episodio non ha audio riproducibile."
+
+msgid "Title"
+msgstr "Titolo"
+
+msgid "UP/DOWN: Scroll   LEFT/RIGHT: Page   HELP/EXIT: Close"
+msgstr "SU/GIÙ: Scorri   SINISTRA/DESTRA: Pagina   HELP/EXIT: Chiudi"
+
+msgid "Unable to add to playlist."
+msgstr "Impossibile aggiungere alla playlist."
+
+msgid "Unable to play selected track"
+msgstr "Impossibile riprodurre il brano selezionato"
+
+msgid "Unable to subscribe."
+msgstr "Impossibile iscriversi."
+
+msgid "Unknown Genre"
+msgstr "Genere sconosciuto"
+
+msgid "Unknown Year"
+msgstr "Anno sconosciuto"
+
+msgid "Unsubscribe"
+msgstr "Annulla iscrizione"
+
+msgid "Update Library"
+msgstr "Aggiorna libreria"
+
+msgid "Year"
+msgstr "Anno"
+
+msgid "album(s)"
+msgstr "album"
+
+msgid "computed: size/duration"
+msgstr "calcolato: dimensione/durata"
+
+msgid "from file extension"
+msgstr "dall'estensione del file"
+
+msgid "station info"
+msgstr "info stazione"
+
+msgid "track(s)"
+msgstr "brani"
+
+msgid "Podcasts"
+msgstr "Podcast"
+
+msgid "Lyrics"
+msgstr "Testi"
+
+msgid "Lyrics LRC"
+msgstr "Testi LRC"
+
+msgid "Lyrics Embedded"
+msgstr "Testi incorporati"
+
+msgid "Lyrics TXT"
+msgstr "Testi TXT"
+
+msgid ""
+"LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   PLAY: Play   INFO: Select"
+" Playlist   HELP: Help   MENU: Menu   EXIT: Back"
+msgstr ""
+"SINISTRA/DESTRA: Colonna   SU/GIÙ: Sposta   OK: Azioni   PLAY: Riproduci   "
+"INFO: Seleziona playlist   HELP: Aiuto   MENU: Menu   EXIT: Indietro"
+
+msgid ""
+"LEFT/RIGHT: Column   UP/DOWN: Move   OK: Actions   INFO: Search   HELP: Help"
+"   MENU: Menu   EXIT: Back"
+msgstr ""
+"SINISTRA/DESTRA: Colonna   SU/GIÙ: Sposta   OK: Azioni   INFO: Cerca   HELP:"
+" Aiuto   MENU: Menu   EXIT: Indietro"
+
+msgid "Clear the local station database?"
+msgstr "Cancellare il database locale delle stazioni?"
+
+msgid "Downloading station database, please wait..."
+msgstr "Download del database delle stazioni, attendere..."
+
+msgid "No stations available yet. Download the station database now?"
+msgstr ""
+"Nessuna stazione disponibile per ora. Scaricare ora il database delle "
+"stazioni?"
+
+msgid ""
+"OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   RED: Update "
+"Station Database   BLUE: Clear Station List   MENU: Menu   EXIT: Save & Back"
+msgstr ""
+"OK: Modifica   SINISTRA/DESTRA: Cambia   GIALLO: Cancella cronologia radio"
+"   ROSSO: Aggiorna database stazioni   BLU: Svuota elenco stazioni   MENU: "
+"Menu   EXIT: Salva e indietro"
+
+msgid "Station database updated: %d station(s)."
+msgstr "Database delle stazioni aggiornato: %d stazioni."
+
+msgid "Station list cleared."
+msgstr "Elenco stazioni svuotato."
+
+msgid "Update failed -- keeping existing database (%d station(s))."
+msgstr ""
+"Aggiornamento non riuscito -- il database esistente viene mantenuto (%d "
+"stazioni)."
+
+msgid "Update failed. No station data available."
+msgstr "Aggiornamento non riuscito. Nessun dato sulle stazioni disponibile."
+
+msgid "Updating station database, please wait..."
+msgstr "Aggiornamento del database delle stazioni, attendere..."
+
+msgid "Clear history"
+msgstr "Cancella cronologia"
+
+msgid "Clear station list"
+msgstr "Svuota elenco stazioni"
+
+msgid ""
+"OK: Edit   LEFT/RIGHT: Change   YELLOW: Clear Radio History   MENU: Menu   "
+"EXIT: Save & Back"
+msgstr ""
+"OK: Modifica   SINISTRA/DESTRA: Cambia   GIALLO: Cancella cronologia radio"
+"   MENU: Menu   EXIT: Salva e indietro"
+
+msgid "Edit playlist"
+msgstr "Modifica playlist"
+
+msgid "Remove from playlist"
+msgstr "Rimuovi dalla playlist"
+
+msgid "Removed from playlist: %s"
+msgstr "Rimosso dalla playlist: %s"
+
+msgid "Station not found in playlist: %s"
+msgstr "Stazione non trovata nella playlist: %s"
+
+msgid "Unable to remove from playlist."
+msgstr "Impossibile rimuovere dalla playlist."
+
+msgid "Update stations"
+msgstr "Aggiorna stazioni"
+
+msgid "Added to favorites: %s"
+msgstr "Aggiunto ai preferiti: %s"
+
+msgid "No favorite lists available."
+msgstr "Nessuna lista dei preferiti disponibile."
+
+msgid "Remove from Favorites"
+msgstr "Rimuovi dai preferiti"
+
+msgid "Removed from favorites: %s"
+msgstr "Rimosso dai preferiti: %s"
+
+msgid "Station not found in favorites: %s"
+msgstr "Stazione non trovata nei preferiti: %s"
+
+msgid "Unable to add to favorites."
+msgstr "Impossibile aggiungere ai preferiti."
+
+msgid "Save failed: %s"
+msgstr "Salvataggio non riuscito: %s"
+
+msgid "measured"
+msgstr "misurato"
+
+msgid "Warning: this station may not work."
+msgstr "Attenzione: questa stazione potrebbe non funzionare."
+
+msgid "Warning: this episode may not work."
+msgstr "Attenzione: questo episodio potrebbe non funzionare."
+
+msgid " (NOT installed)"
+msgstr " (NON installato)"
+
+msgid " (installed)"
+msgstr " (installato)"
+
+msgid "Auto-play previous channel on Internet Radio"
+msgstr "Riproduci automaticamente il canale precedente della radio Internet"
+
+msgid "Automatically play next track"
+msgstr "Riproduci automaticamente il brano successivo"
+
+msgid "Custom background color"
+msgstr "Colore di sfondo personalizzato"
+
+msgid "Hidden files"
+msgstr "File nascosti"
+
+msgid "Log station codec info (Internet Radio)"
+msgstr "Registra le info sul codec delle stazioni (radio Internet)"
+
+msgid "Logging level"
+msgstr "Livello di registrazione"
+
+msgid "Lyrics offset step (seconds)"
+msgstr "Passo di regolazione dei testi (secondi)"
+
+msgid "Podcast Index API key"
+msgstr "Chiave API Podcast Index"
+
+msgid "Podcast Index API secret"
+msgstr "Segreto API Podcast Index"
+
+msgid "Radio default country"
+msgstr "Paese predefinito della radio"
+
+msgid "Radio default language"
+msgstr "Lingua predefinita della radio"
+
+msgid "Radio history size"
+msgstr "Dimensione cronologia radio"
+
+msgid "Radio navigation mode"
+msgstr "Modalità di navigazione radio"
+
+msgid "Resume playback (future)"
+msgstr "Riprendi riproduzione (in futuro)"
+
+msgid "Resume radio station on start"
+msgstr "Riprendi la stazione radio all'avvio"
+
+msgid "Seek step (seconds)"
+msgstr "Passo di spostamento (secondi)"
+
+msgid "Show elapsed time"
+msgstr "Mostra il tempo trascorso"
+
+msgid "Show in main menu (restart required)"
+msgstr "Mostra nel menu principale (richiede riavvio)"
+
+msgid "Show playback state"
+msgstr "Mostra lo stato di riproduzione"
+
+msgid "Show progress bar"
+msgstr "Mostra la barra di avanzamento"
+
+msgid "Show remaining time"
+msgstr "Mostra il tempo rimanente"
+
+msgid "Show upper hint row"
+msgstr "Mostra la riga di suggerimenti superiore"
+
+msgid "Skin"
+msgstr "Skin"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Use ExtEplayer3 for radio"
+msgstr "Usa ExtEplayer3 per la radio"
+
+msgid "Use ffprobe for codec info"
+msgstr "Usa ffprobe per le info sul codec"
+
+msgid "Yle EPG app_id"
+msgstr "Yle EPG app_id"
+
+msgid "Yle EPG app_key"
+msgstr "Yle EPG app_key"
+
+msgid "LEFT/RIGHT: Panel"
+msgstr "SINISTRA/DESTRA: Pannello"
+
+msgid "UP/DOWN: Move"
+msgstr "SU/GIÙ: Sposta"
+
+msgid "OK: Play"
+msgstr "OK: Riproduci"
+
+msgid "INFO: Search"
+msgstr "INFO: Cerca"
+
+msgid "MENU: Menu"
+msgstr "MENU: Menu"
+
+msgid "MENU: Settings"
+msgstr "MENU: Impostazioni"
+
+msgid "MENU: Save"
+msgstr "MENU: Salva"
+
+msgid "EXIT: Back"
+msgstr "EXIT: Indietro"
+
+msgid "CH+/CH-: Page"
+msgstr "CH+/CH-: Pagina"
+
+msgid "OK: Options"
+msgstr "OK: Opzioni"
+
+msgid "LEFT/RIGHT: Column"
+msgstr "SINISTRA/DESTRA: Colonna"
+
+msgid "OK: Actions"
+msgstr "OK: Azioni"
+
+msgid "PLAY: Play"
+msgstr "PLAY: Riproduci"
+
+msgid "INFO: Select Playlist"
+msgstr "INFO: Seleziona playlist"
+
+msgid "HELP: Help"
+msgstr "HELP: Aiuto"
+
+msgid "No playlist selected"
+msgstr "Nessuna playlist selezionata"
+
+msgid "Press EPG/INFO to search"
+msgstr "Premi EPG/INFO per cercare"
+
+msgid "%d station(s)"
+msgstr "%d stazioni"
+
+msgid "OK: Edit"
+msgstr "OK: Modifica"
+
+msgid "LEFT/RIGHT: Change"
+msgstr "SINISTRA/DESTRA: Cambia"
+
+msgid "YELLOW: Clear Radio History"
+msgstr "GIALLO: Cancella cronologia radio"
+
+msgid "EXIT: Save & Back"
+msgstr "EXIT: Salva e indietro"
+
+msgid "Clear Radio History"
+msgstr "Cancella cronologia radio"
+
+msgid "Folder the file Browser opens in by default."
+msgstr ""
+"Cartella in cui si apre per impostazione predefinita il browser dei file."
+
+msgid "Folder scanned for the Music Library."
+msgstr "Cartella analizzata per la libreria musicale."
+
+msgid "Show files and folders starting with a dot."
+msgstr "Mostra file e cartelle che iniziano con un punto."
+
+msgid "Add MediaPlayer3 to the main menu."
+msgstr "Aggiungi MediaPlayer3 al menu principale."
+
+msgid "Interface language."
+msgstr "Lingua dell'interfaccia."
+
+msgid "Light or dark background style for the redesigned screens."
+msgstr "Stile di sfondo chiaro o scuro per le schermate ridisegnate."
+
+msgid "Colour theme for screens not yet using the new skin."
+msgstr "Tema di colori per le schermate che non usano ancora la nuova skin."
+
+msgid "Background colour used when Theme is set to Custom."
+msgstr "Colore di sfondo usato quando il tema è impostato su Personalizzato."
+
+msgid "Resume the last track on startup (not yet implemented)."
+msgstr "Riprendi l'ultimo brano all'avvio (non ancora implementato)."
+
+msgid "Play the next track when one finishes."
+msgstr "Riproduci il brano successivo quando uno finisce."
+
+msgid "How far each seek key press moves playback."
+msgstr ""
+"Di quanto si sposta la riproduzione a ogni pressione del tasto di "
+"spostamento."
+
+msgid "How far each lyrics-offset key press shifts timing."
+msgstr ""
+"Di quanto si sposta la sincronizzazione a ogni pressione del tasto di "
+"regolazione dei testi."
+
+msgid ""
+"Detect the real codec/bitrate instead of guessing from the file extension."
+msgstr ""
+"Rileva il vero codec/bitrate invece di indovinarlo dall'estensione del file."
+
+msgid "Country filter Internet Radio starts with."
+msgstr "Filtro paese con cui parte la radio Internet."
+
+msgid "Language filter Internet Radio starts with."
+msgstr "Filtro lingua con cui parte la radio Internet."
+
+msgid "Whether CH+/CH- browses favourites or history."
+msgstr "Indica se CH+/CH- scorre i preferiti o la cronologia."
+
+msgid "How many recently played stations to remember."
+msgstr "Quante stazioni ascoltate di recente ricordare."
+
+msgid "Reopen the last playing station automatically."
+msgstr "Riapri automaticamente l'ultima stazione in riproduzione."
+
+msgid "Use the ExtEplayer3 backend for Internet Radio playback."
+msgstr "Usa il backend ExtEplayer3 per la riproduzione della radio Internet."
+
+msgid "API app_id for Yle radio programme data."
+msgstr "app_id dell'API per i dati dei programmi radio Yle."
+
+msgid "API app_key for Yle radio programme data."
+msgstr "app_key dell'API per i dati dei programmi radio Yle."
+
+msgid "API key for searching podcasts."
+msgstr "Chiave API per la ricerca dei podcast."
+
+msgid "API secret for searching podcasts."
+msgstr "Segreto API per la ricerca dei podcast."
+
+msgid "Show the playback progress bar on the Player screen."
+msgstr ""
+"Mostra la barra di avanzamento della riproduzione nella schermata Player."
+
+msgid "Show elapsed time on the Player screen."
+msgstr "Mostra il tempo trascorso nella schermata Player."
+
+msgid "Show remaining time on the Player screen."
+msgstr "Mostra il tempo rimanente nella schermata Player."
+
+msgid "Show Playing/Paused status on the Player screen."
+msgstr "Mostra lo stato Riproduzione/Pausa nella schermata Player."
+
+msgid "Write detected station codec info to the log."
+msgstr "Scrive nel registro le info sul codec rilevate delle stazioni."
+
+msgid "How much detail is written to the log file."
+msgstr "Quanti dettagli vengono scritti nel file di registro."
+
+msgid "OK: Select"
+msgstr "OK: Seleziona"
+
+msgid "MENU/EXIT: Close"
+msgstr "MENU/EXIT: Chiudi"
+
+msgid "Radio search result limit (0 = unlimited)"
+msgstr "Limite risultati di ricerca radio (0 = illimitato)"
+
+msgid "Unlimited results for own language"
+msgstr "Risultati illimitati per la propria lingua"
+
+msgid ""
+"Maximum stations shown per search. 0 shows every match, however many that "
+"is."
+msgstr ""
+"Numero massimo di stazioni mostrate per ricerca. 0 mostra tutte le "
+"corrispondenze, qualunque sia il loro numero."
+
+msgid ""
+"Ignore the result limit when the Language filter matches your own app "
+"language."
+msgstr ""
+"Ignora il limite dei risultati quando il filtro lingua corrisponde alla "
+"lingua dell'app."
+
+msgid "Radio station limit (0 = unlimited)"
+msgstr "Limite stazioni radio (0 = illimitato)"
+
+msgid ""
+"Maximum stations per search, and per station database update. 0 means no "
+"limit -- as many as RadioBrowser actually has."
+msgstr ""
+"Numero massimo di stazioni per ricerca e per aggiornamento del database "
+"delle stazioni. 0 significa nessun limite -- tutte quelle che RadioBrowser "
+"ha."
+
+msgid "Download lyrics"
+msgstr "Scarica i testi"
+
+msgid "Download lyrics?"
+msgstr "Scaricare i testi?"
+
+msgid "Downloading lyrics, please wait..."
+msgstr "Download dei testi, attendere..."
+
+msgid "Synced lyrics downloaded."
+msgstr "Testi sincronizzati scaricati."
+
+msgid ""
+"Lyrics downloaded (plain text -- LRCLIB has no synced version for this "
+"track)."
+msgstr ""
+"Testi scaricati (testo semplice -- LRCLIB non ha una versione sincronizzata "
+"per questo brano)."
+
+msgid "LRCLIB has this track marked as instrumental -- no lyrics to download."
+msgstr ""
+"LRCLIB indica questo brano come strumentale -- nessun testo da scaricare."
+
+msgid "No lyrics found on LRCLIB for this track."
+msgstr "Nessun testo trovato su LRCLIB per questo brano."
+
+msgid "This track already has lyrics -- nothing downloaded."
+msgstr "Questo brano ha già i testi -- non è stato scaricato nulla."
+
+msgid "Missing artist/title tags -- can't search LRCLIB for this track."
+msgstr ""
+"Tag artista/titolo mancanti -- impossibile cercare questo brano su LRCLIB."
+
+msgid "Lyrics download failed. Check your network connection."
+msgstr "Download dei testi non riuscito. Controlla la connessione di rete."
+
+msgid "synced"
+msgstr "sincronizzati"
+
+msgid "plain text"
+msgstr "testo semplice"
+
+msgid "instrumental"
+msgstr "strumentale"
+
+msgid "not found"
+msgstr "non trovati"
+
+msgid "already had lyrics"
+msgstr "aveva già i testi"
+
+msgid "missing tags"
+msgstr "tag mancanti"
+
+msgid "failed"
+msgstr "non riuscito"
+
+msgid "Lyrics download finished: %s."
+msgstr "Download dei testi completato: %s."
+
+msgid "No audio files found in this directory."
+msgstr "Nessun file audio trovato in questa cartella."
+
+msgid "Also download lyrics for subdirectories?"
+msgstr "Scaricare i testi anche per le sottocartelle?"
+
+msgid "Show lyrics fullscreen"
+msgstr "Mostra i testi a schermo intero"
+
+msgid "Show cover art fullscreen"
+msgstr "Mostra la copertina a schermo intero"
+
+msgid "No lyrics available."
+msgstr "Nessun testo disponibile."
+
+msgid "No cover art available."
+msgstr "Nessuna copertina disponibile."
+
+msgid "OK / EXIT / YELLOW / LEFT / RIGHT: Close -- UP / DOWN: Adjust timing"
+msgstr ""
+"OK / EXIT / GIALLO / SINISTRA / DESTRA: Chiudi -- SU / GIÙ: Regola la "
+"sincronizzazione"
+
+msgid "Download cover art"
+msgstr "Scarica la copertina"
+
+msgid "Download cover art?"
+msgstr "Scaricare la copertina?"
+
+msgid "Also download cover art for subdirectories?"
+msgstr "Scaricare le copertine anche per le sottocartelle?"
+
+msgid "Downloading cover art, please wait..."
+msgstr "Download della copertina, attendere..."
+
+msgid "Cover art downloaded."
+msgstr "Copertina scaricata."
+
+msgid "This album already has cover art -- nothing downloaded."
+msgstr "Questo album ha già la copertina -- non è stato scaricato nulla."
+
+msgid "No matching cover art found."
+msgstr "Nessuna copertina corrispondente trovata."
+
+msgid "Missing artist/album tags -- can't search for cover art."
+msgstr "Tag artista/album mancanti -- impossibile cercare la copertina."
+
+msgid "Cover art download failed. Check your network connection."
+msgstr ""
+"Download della copertina non riuscito. Controlla la connessione di rete."
+
+msgid "saved"
+msgstr "salvata"
+
+msgid "already had cover art"
+msgstr "aveva già la copertina"
+
+msgid "Cover art download finished: %s."
+msgstr "Download delle copertine completato: %s."
+
+msgid "MusicBrainz is temporarily busy. Try again in a moment."
+msgstr "MusicBrainz è temporaneamente occupato. Riprova tra un momento."
+
+msgid "temporarily busy, try again shortly"
+msgstr "temporaneamente occupato, riprova a breve"
+
+msgid "LRCLIB is temporarily busy. Try again in a moment."
+msgstr "LRCLIB è temporaneamente occupato. Riprova tra un momento."
+
+msgid "Download all"
+msgstr "Scarica tutto"
+
+msgid "Download synced lyrics only (LRC)"
+msgstr "Scarica solo i testi sincronizzati (LRC)"
+
+msgid "Download plain text lyrics only (TXT)"
+msgstr "Scarica solo i testi in formato semplice (TXT)"
+
+msgid "Return to start of playlist"
+msgstr "Torna all'inizio della playlist"
+
+msgid ""
+"The file Browser shows this folder's contents by default. Selected via the "
+"file browser with OK."
+msgstr ""
+"Il browser dei file mostra per impostazione predefinita il contenuto di "
+"questa cartella. Si seleziona tramite il browser dei file con OK."
+
+msgid ""
+"The Music Library is built from the audio files under this folder. Selected "
+"via the file browser with OK."
+msgstr ""
+"La libreria musicale viene creata dai file audio presenti in questa "
+"cartella. Si seleziona tramite il browser dei file con OK."
+
+msgid "Whether the file Browser also shows hidden files (default: no)."
+msgstr ""
+"Indica se il browser dei file mostra anche i file nascosti (predefinito: "
+"no)."
+
+msgid "Lets you launch the program directly from the main menu. (Default: no)"
+msgstr ""
+"Permette di avviare il programma direttamente dal menu principale. "
+"(Predefinito: no)"
+
+msgid "Interface language (default: System)."
+msgstr "Lingua dell'interfaccia (predefinito: Sistema)."
+
+msgid "The program's appearance (default: Light)."
+msgstr "Aspetto del programma (predefinito: Chiaro)."
+
+msgid ""
+"When the playlist ends, start playing it again from the beginning (default: "
+"no)."
+msgstr ""
+"Quando la playlist termina, la riproduce di nuovo dall'inizio (predefinito: "
+"no)."
+
+msgid ""
+"Play the next track in the playlist once the previous one has finished "
+"(default: yes)."
+msgstr ""
+"Riproduce il brano successivo della playlist quando il precedente è "
+"terminato (predefinito: sì)."
+
+msgid ""
+"During playback, seeking jumps this many seconds when you press the seek or "
+"page-arrow key (default: 30)."
+msgstr ""
+"Durante la riproduzione, lo spostamento salta di questo numero di secondi "
+"quando premi il tasto di ricerca o di pagina (predefinito: 30)."
+
+msgid ""
+"If you want to change the timing of the scrolling lyrics, the UP/DOWN keys "
+"shift the timing by this much each press."
+msgstr ""
+"Per modificare la sincronizzazione dei testi scorrevoli, i tasti SU/GIÙ "
+"spostano la sincronizzazione di questo valore a ogni pressione."
+
+msgid ""
+"Used to find out bitrate info for radio stations, podcasts and local music, "
+"and to detect compatibility issues in a stream."
+msgstr ""
+"Serve a ricavare il bitrate di stazioni radio, podcast e musica locale e a "
+"rilevare problemi di compatibilità in uno stream."
+
+msgid ""
+"This region shows first in Internet Radio's own language list (default: "
+"none). Set from the Internet Radio screen by selecting a region and pressing"
+" OK."
+msgstr ""
+"Questa regione appare per prima nell'elenco delle lingue della radio "
+"Internet (predefinito: nessuna). Si imposta dalla schermata Radio Internet "
+"selezionando una regione e premendo OK."
+
+msgid ""
+"This language shows first in Internet Radio's own region list (default: "
+"none). Set from the Internet Radio screen by selecting a language and "
+"pressing OK."
+msgstr ""
+"Questa lingua appare per prima nell'elenco delle regioni della radio "
+"Internet (predefinito: nessuna). Si imposta dalla schermata Radio Internet "
+"selezionando una lingua e premendo OK."
+
+msgid ""
+"The RadioBrowser database can hold a lot of stations. This can limit the "
+"search, keeping your own database small (default: 0). Values over 50000 may "
+"cause problems on some receivers when the saved station list is read back "
+"into memory."
+msgstr ""
+"Il database RadioBrowser può contenere moltissime stazioni. Questo permette "
+"di limitare la ricerca e mantenere piccolo il tuo database (predefinito: 0)."
+" Valori superiori a 50000 possono causare problemi su alcuni ricevitori "
+"quando l'elenco salvato viene riletto in memoria."
+
+msgid ""
+"Even while limiting the database, you can still search for all stations in "
+"your own current language (default: yes)."
+msgstr ""
+"Anche limitando il database, puoi comunque cercare tutte le stazioni nella "
+"tua lingua attuale (predefinito: sì)."
+
+msgid "At most this many stations are kept in the history list (default: 20)."
+msgstr ""
+"Nella cronologia vengono conservate al massimo tante stazioni (predefinito: "
+"20)."
+
+msgid ""
+"If yes, starting the program goes straight into playing the previous radio "
+"station (default: no)."
+msgstr ""
+"Se sì, all'avvio il programma passa direttamente alla riproduzione "
+"dell'ultima stazione radio (predefinito: no)."
+
+msgid "May help some radio stations play correctly (default: no)."
+msgstr ""
+"Può aiutare alcune stazioni radio a funzionare correttamente (predefinito: "
+"no)."
+
+msgid ""
+"If you want radio EPG for Yle's own stations, put your app_id here, from "
+"https://developer.yle.fi/"
+msgstr ""
+"Per avere l'EPG radio delle stazioni Yle, inserisci qui il tuo app_id, "
+"ottenuto da https://developer.yle.fi/"
+
+msgid ""
+"If you want radio EPG for Yle's own stations, put your app_key here, from "
+"https://developer.yle.fi/"
+msgstr ""
+"Per avere l'EPG radio delle stazioni Yle, inserisci qui la tua app_key, "
+"ottenuta da https://developer.yle.fi/"
+
+msgid ""
+"If you want to search podcasts from the Podcast Index service, put your key "
+"here, from https://api.podcastindex.org/"
+msgstr ""
+"Per cercare podcast tramite il servizio Podcast Index, inserisci qui la tua "
+"chiave, ottenuta da https://api.podcastindex.org/"
+
+msgid ""
+"If you want to search podcasts from the Podcast Index service, put your "
+"secret here, from https://api.podcastindex.org/"
+msgstr ""
+"Per cercare podcast tramite il servizio Podcast Index, inserisci qui il tuo "
+"segreto, ottenuto da https://api.podcastindex.org/"
+
+msgid "(Default: yes)"
+msgstr "(Predefinito: sì)"
+
+msgid ""
+"If you want to look into the program's own behaviour and errors in more "
+"depth, choose verbose."
+msgstr ""
+"Per esaminare più a fondo il comportamento e gli errori del programma, "
+"scegli verbose."
+
+msgid "Set as startup directory"
+msgstr "Imposta come cartella di avvio"
+
+msgid "Set as Music Library directory"
+msgstr "Imposta come cartella della libreria musicale"
+
+msgid "{0} set to: {1}"
+msgstr "{0} impostato su: {1}"
+
+msgid "Set as Radio default language"
+msgstr "Imposta come lingua predefinita della radio"
+
+msgid "Set as Radio default country"
+msgstr "Imposta come paese predefinito della radio"
+
+msgid "{0}: {1}?"
+msgstr "{0}: {1}?"
+
+msgid "Yes"
+msgstr "Sì"
+
+msgid "No"
+msgstr "No"
+
+msgid "Clear Radio default language"
+msgstr "Cancella la lingua predefinita della radio"
+
+msgid "Clear Radio default country"
+msgstr "Cancella il paese predefinito della radio"
+
+msgid ""
+"This region shows second in Internet Radio's own language list, right after "
+"\"Any\" (default: none). Set from the Internet Radio screen by selecting a "
+"region and pressing OK."
+msgstr ""
+"Questa regione appare per seconda nell'elenco delle lingue della radio "
+"Internet, subito dopo \"Qualsiasi\" (predefinito: nessuna). Si imposta dalla"
+" schermata Radio Internet selezionando una regione e premendo OK."
+
+msgid ""
+"This language shows second in Internet Radio's own region list, right after "
+"\"Any\" (default: none). Set from the Internet Radio screen by selecting a "
+"language and pressing OK."
+msgstr ""
+"Questa lingua appare per seconda nell'elenco delle regioni della radio "
+"Internet, subito dopo \"Qualsiasi\" (predefinito: nessuna). Si imposta dalla"
+" schermata Radio Internet selezionando una lingua e premendo OK."
+
+msgid ""
+"The program's appearance (default: Light). Test Skin lets you try out a new "
+"one safely -- see SKIN_ELEMENTS.md in its own folder."
+msgstr ""
+"Aspetto del programma (predefinito: Chiaro). Test Skin permette di provare "
+"una nuova skin in sicurezza -- vedi SKIN_ELEMENTS.md nella sua cartella."
+
+msgid ""
+"Shows the OK/MENU/EPG-INFO/HELP/EXIT text row above the colour-button row at"
+" the bottom of each screen. The colour buttons and their own icons stay "
+"visible either way (default: yes)."
+msgstr ""
+"Mostra la riga di testo OK/MENU/EPG-INFO/HELP/EXIT sopra la riga dei tasti "
+"colorati in fondo a ogni schermata. I tasti colorati e le loro icone restano"
+" visibili in entrambi i casi (predefinito: sì)."
+
+msgid ""
+"If yes, choosing Internet Radio from the source menu resumes the last-played"
+" station right away. If no, it opens the channel search list instead "
+"(default: yes)."
+msgstr ""
+"Se sì, scegliendo Radio Internet dal menu delle sorgenti riparte subito "
+"l'ultima stazione ascoltata. Se no, si apre invece l'elenco di ricerca dei "
+"canali (predefinito: sì)."
+
+msgid "add the current track to a playlist"
+msgstr "aggiungi il brano corrente a una playlist"
+
+msgid ""
+"add the current track to a playlist, or open the menu if nothing is loaded"
+msgstr ""
+"aggiungi il brano corrente a una playlist, o apri il menu se nulla è "
+"caricato"
+
+msgid "add the selected station to favorites"
+msgstr "aggiungi la stazione selezionata ai preferiti"
+
+msgid "add to playlist"
+msgstr "aggiungi alla playlist"
+
+msgid "add to playlist (or select playlist in the Playlist column)"
+msgstr ""
+"aggiungi alla playlist (o seleziona la playlist nella colonna Playlist)"
+
+msgid "change the highlighted setting"
+msgstr "modifica l'impostazione evidenziata"
+
+msgid "clear radio history"
+msgstr "cancella la cronologia radio"
+
+msgid "close the fullscreen cover art view"
+msgstr "chiudi la vista a schermo intero della copertina"
+
+msgid "close the fullscreen lyrics view"
+msgstr "chiudi la vista a schermo intero dei testi"
+
+msgid "close the menu"
+msgstr "chiudi il menu"
+
+msgid "close this information screen"
+msgstr "chiudi questa schermata di informazioni"
+
+msgid "create a new playlist"
+msgstr "crea una nuova playlist"
+
+msgid "delete the selected playlist, or remove the selected track"
+msgstr "elimina la playlist selezionata, o rimuovi il brano selezionato"
+
+msgid "edit the highlighted setting"
+msgstr "modifica l'impostazione evidenziata"
+
+msgid "exit MediaPlayer3"
+msgstr "esci da MediaPlayer3"
+
+msgid "go back"
+msgstr "indietro"
+
+msgid "move down"
+msgstr "giù"
+
+msgid "move the selected playlist track down"
+msgstr "sposta giù il brano selezionato della playlist"
+
+msgid "move the selected playlist track up"
+msgstr "sposta su il brano selezionato della playlist"
+
+msgid "move the selected track down"
+msgstr "sposta giù il brano selezionato"
+
+msgid "move the selected track up"
+msgstr "sposta su il brano selezionato"
+
+msgid "move to the left panel"
+msgstr "vai al pannello di sinistra"
+
+msgid "move to the next column"
+msgstr "vai alla colonna successiva"
+
+msgid "move to the previous column"
+msgstr "vai alla colonna precedente"
+
+msgid "move to the right panel"
+msgstr "vai al pannello di destra"
+
+msgid "move up"
+msgstr "su"
+
+msgid "next page"
+msgstr "pagina successiva"
+
+msgid "next track/station"
+msgstr "brano/stazione successiva"
+
+msgid "open the actions menu"
+msgstr "apri il menu delle azioni"
+
+msgid "open the file browser"
+msgstr "apri il browser dei file"
+
+msgid "open the main menu"
+msgstr "apri il menu principale"
+
+msgid "open the menu"
+msgstr "apri il menu"
+
+msgid "open the menu for the current view"
+msgstr "apri il menu della vista corrente"
+
+msgid "open settings"
+msgstr "apri le impostazioni"
+
+msgid "save the current configuration"
+msgstr "salva la configurazione corrente"
+
+msgid "page down"
+msgstr "pagina giù"
+
+msgid "page up"
+msgstr "pagina su"
+
+msgid "pause"
+msgstr "pausa"
+
+msgid "play"
+msgstr "riproduci"
+
+msgid "play the selected file"
+msgstr "riproduci il file selezionato"
+
+msgid "previous page"
+msgstr "pagina precedente"
+
+msgid "previous track/station"
+msgstr "brano/stazione precedente"
+
+msgid "remove from playlist"
+msgstr "rimuovi dalla playlist"
+
+msgid "remove the current track from a playlist"
+msgstr "rimuovi il brano corrente da una playlist"
+
+msgid "save and exit"
+msgstr "salva ed esci"
+
+msgid "scroll down"
+msgstr "scorri giù"
+
+msgid "scroll up"
+msgstr "scorri su"
+
+msgid "search"
+msgstr "cerca"
+
+msgid "search by name"
+msgstr "cerca per nome"
+
+msgid "seek backward"
+msgstr "indietro veloce"
+
+msgid "seek backward a short step"
+msgstr "indietro di un piccolo passo"
+
+msgid "seek forward"
+msgstr "avanti veloce"
+
+msgid "seek forward a short step"
+msgstr "avanti di un piccolo passo"
+
+msgid "select the highlighted entry"
+msgstr "seleziona la voce evidenziata"
+
+msgid "show information about this screen"
+msgstr "mostra informazioni su questa schermata"
+
+msgid "show lyrics fullscreen"
+msgstr "mostra i testi a schermo intero"
+
+msgid "skip to the next track"
+msgstr "passa al brano successivo"
+
+msgid "skip to the previous track"
+msgstr "passa al brano precedente"
+
+msgid "stop"
+msgstr "stop"
+
+msgid "subscribe, or add episode to a playlist"
+msgstr "iscriviti, o aggiungi l'episodio a una playlist"
+
+msgid "switch between the player and information views"
+msgstr "passa tra le viste player e informazioni"
+
+msgid "switch to internet radio"
+msgstr "passa alla radio Internet"
+
+msgid "unsubscribe"
+msgstr "annulla l'iscrizione"
+
+msgid "update library"
+msgstr "aggiorna la libreria"
+
+msgid "RED: Remove"
+msgstr "ROSSO: Rimuovi"
+
+msgid "GREEN: Add"
+msgstr "VERDE: Aggiungi"
+
+msgid "GREEN: Open/Add"
+msgstr "VERDE: Apri/Aggiungi"
+
+msgid "RED: Playlist"
+msgstr "ROSSO: Playlist"
+
+msgid "GREEN: Source"
+msgstr "VERDE: Sorgente"
+
+msgid "YELLOW: Lyrics"
+msgstr "GIALLO: Testi"
+
+msgid "BLUE: Player/Info"
+msgstr "BLU: Player/Info"
+
+msgid "Add"
+msgstr "Aggiungi"
+
+msgid "Open/Add"
+msgstr "Apri/Aggiungi"
+
+msgid "Player/Info"
+msgstr "Player/Info"
+
+msgid "Add/Select"
+msgstr "Aggiungi/Seleziona"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Add to Playlist"
+msgstr "Aggiungi alla playlist"
+
+msgid "Delete/Remove"
+msgstr "Elimina/Rimuovi"
+
+msgid "Subscribe/Add"
+msgstr "Iscriviti/Aggiungi"
+
+msgid "New"
+msgstr "Nuovo"
+
+msgid "Available"
+msgstr "Disponibili"
+
+msgid "Press YELLOW to search"
+msgstr "Premi GIALLO per cercare"
+
+msgid "choose the podcast language"
+msgstr "scegli la lingua dei podcast"
+
+msgid "Fetch popular podcasts"
+msgstr "Ottieni i podcast popolari"
+
+msgid "Popular podcasts"
+msgstr "Podcast popolari"
+
+msgid "No popular podcasts found."
+msgstr "Nessun podcast popolare trovato."
+
+msgid "System language"
+msgstr "Lingua di sistema"
+
+msgid "All languages"
+msgstr "Tutte le lingue"
+
+msgid "Description"
+msgstr "Descrizione"
+
+msgid "YELLOW: Description"
+msgstr "GIALLO: Descrizione"
+
+msgid "Show description fullscreen"
+msgstr "Mostra la descrizione a schermo intero"
+
+msgid "No description available."
+msgstr "Nessuna descrizione disponibile."
+
+msgid "OK / EXIT / YELLOW / LEFT / RIGHT: Close -- UP / DOWN: Scroll"
+msgstr "OK / EXIT / GIALLO / SINISTRA / DESTRA: Chiudi -- SU / GIÙ: Scorri"
+
+msgid "show lyrics or episode description fullscreen"
+msgstr "mostra a schermo intero i testi o la descrizione dell'episodio"
+
+msgid "search or fetch popular podcasts"
+msgstr "cerca od ottieni i podcast popolari"
+
+msgid "Search: {0} ({1} podcasts)"
+msgstr "Ricerca: {0} ({1} podcast)"
+
+msgid "Podcast search limit"
+msgstr "Limite di ricerca podcast"
+
+msgid ""
+"Maximum number of podcasts requested from Podcast Index per search or "
+"popular-podcasts fetch (10-1000, default 1000)."
+msgstr ""
+"Numero massimo di podcast richiesti a Podcast Index per ogni ricerca o "
+"richiesta dei podcast popolari (10-1000, predefinito 1000)."
+
+msgid "Start recording"
+msgstr "Avvia registrazione"
+
+msgid "Stop recording"
+msgstr "Ferma registrazione"
+
+msgid "Recording started: {0}"
+msgstr "Registrazione avviata: {0}"
+
+msgid ""
+"No recording folder available. Set one in Settings, or connect a disk/USB."
+msgstr ""
+"Nessuna cartella di registrazione disponibile. Impostane una nelle "
+"impostazioni, o collega un disco/USB."
+
+msgid "Not enough free disk space for recording."
+msgstr "Spazio libero su disco insufficiente per la registrazione."
+
+msgid "Recording is already in progress."
+msgstr "Una registrazione è già in corso."
+
+msgid "No stream to record."
+msgstr "Nessuno stream da registrare."
+
+msgid "Recording could not be started."
+msgstr "Impossibile avviare la registrazione."
+
+msgid "Recording is not supported for this stream type (HLS)."
+msgstr "La registrazione non è supportata per questo tipo di stream (HLS)."
+
+msgid ""
+"This stream address is a playlist, not a direct stream, so it cannot be "
+"recorded."
+msgstr ""
+"Questo indirizzo di stream è una playlist, non uno stream diretto, quindi "
+"non può essere registrato."
+
+msgid "This address did not return an audio stream, so it cannot be recorded."
+msgstr ""
+"Questo indirizzo non ha restituito uno stream audio, quindi non può essere "
+"registrato."
+
+msgid "Recording stopped: the stream connection was lost."
+msgstr "Registrazione interrotta: la connessione allo stream è andata persa."
+
+msgid "Recording stopped: disk space ran out."
+msgstr "Registrazione interrotta: spazio su disco esaurito."
+
+msgid "Recording failed: the file could not be written."
+msgstr "Registrazione non riuscita: impossibile scrivere il file."
+
+msgid "Recording failed: nothing was received."
+msgstr "Registrazione non riuscita: non è stato ricevuto nulla."
+
+msgid "Recording stopped early."
+msgstr "Registrazione interrotta in anticipo."
+
+msgid "Recording failed."
+msgstr "Registrazione non riuscita."
+
+msgid "Recording saved: {0}"
+msgstr "Registrazione salvata: {0}"
+
+msgid "Added to playlist: {0}"
+msgstr "Aggiunto alla playlist: {0}"
+
+msgid "Recordings"
+msgstr "Registrazioni"
+
+msgid "Recording folder"
+msgstr "Cartella di registrazione"
+
+msgid ""
+"Folder where radio recordings are saved (a Radio sub-folder is used). Leave "
+"empty for the default: a Recordings folder in MediaPlayer3's own data folder"
+" on disk/USB."
+msgstr ""
+"Cartella in cui vengono salvate le registrazioni radio (viene usata una "
+"sottocartella Radio). Lascia vuoto per il valore predefinito: una cartella "
+"Recordings nella cartella dati di MediaPlayer3 su disco/USB."
+
+msgid "Record episode"
+msgstr "Registra episodio"
+
+msgid "Downloading episode: {0}"
+msgstr "Download dell'episodio: {0}"
+
+msgid "A podcast download is already in progress."
+msgstr "Un download di podcast è già in corso."
+
+msgid "Episode saved: {0}"
+msgstr "Episodio salvato: {0}"
+
+msgid "Download failed: the connection was lost."
+msgstr "Download non riuscito: la connessione è andata persa."
+
+msgid "Download stopped: disk space ran out."
+msgstr "Download interrotto: spazio su disco esaurito."
+
+msgid "Download failed."
+msgstr "Download non riuscito."
+
+msgid "Downloading: {0} - {1}"
+msgstr "Download: {0} - {1}"
+
+msgid "Update"
+msgstr "Aggiorna"
+
+msgid "Delete file"
+msgstr "Elimina file"
+
+msgid "Delete the file \"{0}\" from the disk?"
+msgstr "Eliminare il file \"{0}\" dal disco?"
+
+msgid "The file could not be deleted."
+msgstr "Impossibile eliminare il file."
+
+msgid "No new recordings found."
+msgstr "Nessuna nuova registrazione trovata."
+
+msgid "{0} recordings added to the playlist."
+msgstr "{0} registrazioni aggiunte alla playlist."
+
+msgid "Radio time shift"
+msgstr "Time shift radio"
+
+msgid ""
+"If yes, the playing radio station is buffered on disk (in the recording "
+"folder) so you can pause and rewind it; the total time grows while you "
+"listen and the remaining time shows the delay behind live. Needs a recording"
+" folder on a disk or USB stick (default: yes)."
+msgstr ""
+"Se sì, la stazione radio in riproduzione viene memorizzata nel buffer su "
+"disco (nella cartella di registrazione) così puoi metterla in pausa e "
+"riavvolgerla; la durata totale cresce mentre ascolti e il tempo rimanente "
+"mostra il ritardo rispetto alla diretta. Richiede una cartella di "
+"registrazione su disco o chiavetta USB (predefinito: sì)."
+
+msgid "Time shift length (minutes)"
+msgstr "Durata del time shift (minuti)"
+
+msgid ""
+"How much of the station is kept in the buffer. Older audio is deleted "
+"automatically (default: 120, 5-480). 120 minutes of a 128 kbit/s station "
+"needs about 120 MB."
+msgstr ""
+"Quanta parte della stazione viene conservata nel buffer. L'audio più vecchio"
+" viene eliminato automaticamente (predefinito: 120, 5-480). 120 minuti di "
+"una stazione a 128 kbit/s richiedono circa 120 MB."
+
+msgid "Jump to live"
+msgstr "Vai alla diretta"
+
+msgid "From the start of the time shift ({0})"
+msgstr "Dall'inizio del time shift ({0})"
+
+msgid "From now"
+msgstr "Da adesso"
+
+msgid "Time shift stopped: disk space ran out. Playing the stream directly."
+msgstr ""
+"Time shift interrotto: spazio su disco esaurito. Lo stream viene riprodotto "
+"direttamente."
+
+msgid ""
+"Time shift stopped: the connection was lost. Playing the stream directly."
+msgstr ""
+"Time shift interrotto: la connessione è andata persa. Lo stream viene "
+"riprodotto direttamente."
+
+msgid "This HLS stream is encrypted, so it cannot be recorded."
+msgstr "Questo stream HLS è cifrato, quindi non può essere registrato."
+
+msgid "Episode"
+msgstr "Episodio"
+
+msgid "Duration"
+msgstr "Durata"
+
+msgid "Recording length"
+msgstr "Durata della registrazione"
+
+msgid "Identify song"
+msgstr "Identifica il brano"
+
+msgid "Identifying the song..."
+msgstr "Identificazione del brano..."
+
+msgid "Match"
+msgstr "Corrispondenza"
+
+msgid ""
+"Set your AcoustID application key in Settings first (free at "
+"acoustid.org/new-application)."
+msgstr ""
+"Imposta prima la tua chiave applicazione AcoustID nelle impostazioni "
+"(gratuita su acoustid.org/new-application)."
+
+msgid "No tool for making an audio fingerprint was found on this receiver."
+msgstr ""
+"Su questo ricevitore non è stato trovato alcuno strumento per creare "
+"un'impronta audio."
+
+msgid ""
+"The bundled fingerprint tool does not run on this receiver's processor. See "
+"the log for details."
+msgstr ""
+"Lo strumento di impronta incluso non funziona sul processore di questo "
+"ricevitore. Vedi il registro per i dettagli."
+
+msgid ""
+"No audio decoder (ffmpeg or gst-launch-1.0) was found on this receiver for "
+"song identification."
+msgstr ""
+"Su questo ricevitore non è stato trovato alcun decoder audio (ffmpeg o gst-"
+"launch-1.0) per l'identificazione dei brani."
+
+msgid ""
+"Could not get an audio sample to identify (HLS streams need Radio time shift"
+" to be on)."
+msgstr ""
+"Impossibile ottenere un campione audio da identificare (gli stream HLS "
+"richiedono che il time shift radio sia attivo)."
+
+msgid "The song was not recognized."
+msgstr "Il brano non è stato riconosciuto."
+
+msgid "Song identification failed: the AcoustID service could not be reached."
+msgstr ""
+"Identificazione del brano non riuscita: impossibile raggiungere il servizio "
+"AcoustID."
+
+msgid "Song identification is already running."
+msgstr "L'identificazione del brano è già in corso."
+
+msgid "Song identification failed."
+msgstr "Identificazione del brano non riuscita."
+
+msgid "AcoustID application key"
+msgstr "Chiave applicazione AcoustID"
+
+msgid "fpcalc path (empty = automatic)"
+msgstr "Percorso di fpcalc (vuoto = automatico)"
+
+msgid ""
+"Used by OK menu > Identify song. Leave empty to use the key bundled with the"
+" plugin, or get your own free key at https://acoustid.org/new-application "
+"(register an application, copy its API key here)."
+msgstr ""
+"Usata dal menu OK > Identifica il brano. Lascia vuoto per usare la chiave "
+"inclusa nel plugin, oppure ottieni la tua chiave gratuita su "
+"https://acoustid.org/new-application (registra un'applicazione, copia qui la"
+" sua chiave API)."
+
+msgid ""
+"Song identification uses the fingerprint tool bundled with the plugin. Only "
+"if you have Chromaprint's fpcalc installed and want to use it instead, enter"
+" its full path; leave empty for automatic."
+msgstr ""
+"L'identificazione dei brani usa lo strumento di impronta incluso nel plugin."
+" Inserisci il percorso completo solo se hai installato fpcalc di Chromaprint"
+" e vuoi usare quello; lascia vuoto per l'automatico."
+
+msgid "Submit fingerprint to AcoustID"
+msgstr "Invia l'impronta ad AcoustID"
+
+msgid "AcoustID user key (for submitting)"
+msgstr "Chiave utente AcoustID (per l'invio)"
+
+msgid ""
+"Needed for OK menu > Submit fingerprint to AcoustID (adds your own music to "
+"the AcoustID database). Get it free: sign in at https://acoustid.org/login "
+"(a MusicBrainz account works), then open https://acoustid.org/api-key and "
+"copy 'Your API key' here. It is personal; do not share it."
+msgstr ""
+"Necessaria per il menu OK > Invia l'impronta ad AcoustID (aggiunge la tua "
+"musica al database AcoustID). Ottienila gratis: accedi su "
+"https://acoustid.org/login (va bene anche un account MusicBrainz), poi apri "
+"https://acoustid.org/api-key e copia qui 'Your API key'. È personale; non "
+"condividerla."
+
+msgid "Set your AcoustID application key in Settings first."
+msgstr "Imposta prima la tua chiave applicazione AcoustID nelle impostazioni."
+
+msgid ""
+"Set your AcoustID user key in Settings first (get it at "
+"https://acoustid.org/api-key after signing in)."
+msgstr ""
+"Imposta prima la tua chiave utente AcoustID nelle impostazioni (ottienila su"
+" https://acoustid.org/api-key dopo aver effettuato l'accesso)."
+
+msgid ""
+"The file has no usable tags. Submitting needs a MusicBrainz ID or both "
+"artist and title in the tags."
+msgstr ""
+"Il file non ha tag utilizzabili. L'invio richiede un ID MusicBrainz oppure "
+"sia artista sia titolo nei tag."
+
+msgid "The length of the track is not known, so it cannot be submitted."
+msgstr "La durata del brano non è nota, quindi non può essere inviato."
+
+msgid ""
+"No audio decoder (ffmpeg or gst-launch-1.0) was found on this receiver."
+msgstr ""
+"Su questo ricevitore non è stato trovato alcun decoder audio (ffmpeg o gst-"
+"launch-1.0)."
+
+msgid "Could not read audio from the file."
+msgstr "Impossibile leggere l'audio dal file."
+
+msgid "Submitting failed: the AcoustID service could not be reached."
+msgstr "Invio non riuscito: impossibile raggiungere il servizio AcoustID."
+
+msgid "A submission is already running."
+msgstr "Un invio è già in corso."
+
+msgid "Submitting failed."
+msgstr "Invio non riuscito."
+
+msgid ""
+"Making the fingerprint and submitting it. This takes about half a minute..."
+msgstr ""
+"Creazione dell'impronta e invio in corso. Richiede circa mezzo minuto..."
+
+msgid ""
+"Submitted: {0}\n"
+"The fingerprint is now in the AcoustID database."
+msgstr ""
+"Inviato: {0}\n"
+"L'impronta è ora nel database AcoustID."
+
+msgid ""
+"Submitted: {0}\n"
+"AcoustID is still processing it; it should appear in the database shortly."
+msgstr ""
+"Inviato: {0}\n"
+"AcoustID la sta ancora elaborando; dovrebbe comparire a breve nel database."
+
+msgid ""
+"This track is already in the AcoustID database as:\n"
+"{0} - {1}\n"
+"\n"
+"Submit it anyway?"
+msgstr ""
+"Questo brano è già nel database AcoustID come:\n"
+"{0} - {1}\n"
+"\n"
+"Inviarlo comunque?"
+
+msgid "Identifying song..."
+msgstr "Identificazione del brano..."
+
+msgid "Submitting fingerprint..."
+msgstr "Invio dell'impronta..."
+
+msgid "Downloading lyrics..."
+msgstr "Download dei testi..."
+
+msgid "Downloading cover art..."
+msgstr "Download della copertina..."
+
+msgid "Searching stations..."
+msgstr "Ricerca delle stazioni..."
+
+msgid "Updating station database..."
+msgstr "Aggiornamento del database delle stazioni..."
+
+msgid "Lyrics download failed."
+msgstr "Download dei testi non riuscito."
+
+msgid "Cover art download failed."
+msgstr "Download della copertina non riuscito."
+
+msgid "Lyrics download started in the background."
+msgstr "Il download dei testi è iniziato in background."
+
+msgid "Cover art download started in the background."
+msgstr "Il download della copertina è iniziato in background."
+
+msgid "MusicBrainz ID: sent with the tags."
+msgstr "ID MusicBrainz: inviato con i tag."
+
+msgid ""
+"MusicBrainz ID: not in the tags, so AcoustID can only match by artist and "
+"title. Tag the file with MusicBrainz Picard to link it for sure."
+msgstr ""
+"ID MusicBrainz: non presente nei tag, quindi AcoustID può abbinare solo per "
+"artista e titolo. Aggiungi i tag al file con MusicBrainz Picard per "
+"collegarlo con certezza."
+
+msgid ""
+"This sound was already known to AcoustID but was not linked to a MusicBrainz"
+" recording."
+msgstr ""
+"Questo suono era già noto ad AcoustID ma non era collegato a una "
+"registrazione MusicBrainz."
+
+msgid "Loading station filters..."
+msgstr "Caricamento dei filtri delle stazioni..."
+
+msgid "Scanning library..."
+msgstr "Scansione della libreria..."
+
+msgid "Loading episodes..."
+msgstr "Caricamento degli episodi..."
+
+msgid "Searching podcasts..."
+msgstr "Ricerca dei podcast..."
+
+msgid "Fetching popular podcasts..."
+msgstr "Recupero dei podcast popolari..."
+
+msgid "Subscribing..."
+msgstr "Iscrizione..."
+
+msgid "Refreshing podcast..."
+msgstr "Aggiornamento del podcast..."
+
+msgid "Restore default settings"
+msgstr "Ripristina impostazioni predefinite"
+
+msgid "Press OK"
+msgstr "Premi OK"
+
+msgid ""
+"Press OK to set every setting back to its default value. Your API keys "
+"(AcoustID, Podcast Index, Yle) are kept. Internet Radio then uses the region"
+" of the receiver's time zone as its default region."
+msgstr ""
+"Premi OK per riportare ogni impostazione al valore predefinito. Le tue "
+"chiavi API (AcoustID, Podcast Index, Yle) vengono mantenute. La radio "
+"Internet usa poi come regione predefinita quella del fuso orario del "
+"ricevitore."
+
+msgid "Restore all settings to their defaults? Your API keys are kept."
+msgstr ""
+"Ripristinare tutte le impostazioni predefinite? Le tue chiavi API vengono "
+"mantenute."
+
+msgid "Default settings restored."
+msgstr "Impostazioni predefinite ripristinate."
+
+msgid "Add RSS feed"
+msgstr "Aggiungi feed RSS"
+
+msgid "Adding RSS feed..."
+msgstr "Aggiunta del feed RSS..."
+
+msgid "Added: {0}"
+msgstr "Aggiunto: {0}"
+
+msgid ""
+"RSS feed address (e.g. Yle Areena: "
+"https://feeds.yle.fi/areena/v1/series/1-50438875.rss)"
+msgstr ""
+"Indirizzo del feed RSS (es. Yle Areena: "
+"https://feeds.yle.fi/areena/v1/series/1-50438875.rss)"
+
+msgid "Press YELLOW to search or OK to add"
+msgstr "Premi GIALLO per cercare o OK per aggiungere"
+
+msgid ""
+"That is not a valid web address. It should start with http:// or https://."
+msgstr "Non è un indirizzo web valido. Deve iniziare con http:// o https://."
+
+msgid "The address did not return an RSS podcast feed."
+msgstr "L'indirizzo non ha restituito un feed podcast RSS."
+
+msgid "The feed could not be downloaded."
+msgstr "Impossibile scaricare il feed."
+
+msgid "The feed has no playable episodes."
+msgstr "Il feed non ha episodi riproducibili."
+
+msgid "The feed was read but saving the subscription failed."
+msgstr ""
+"Il feed è stato letto ma il salvataggio dell'iscrizione non è riuscito."
+
+msgid "The feed could not be added."
+msgstr "Impossibile aggiungere il feed."
+
+msgid "BLUE: Info"
+msgstr "BLU: Info"
+
+msgid "Info"
+msgstr "Info"
+
+msgid ""
+"OK / EXIT / YELLOW: Close -- LEFT / RIGHT: Change view -- UP / DOWN: Adjust "
+"timing"
+msgstr ""
+"OK / EXIT / GIALLO: Chiudi -- SINISTRA / DESTRA: Cambia vista -- SU / GIÙ: "
+"Regola la sincronizzazione"
+
+msgid "previous view"
+msgstr "vista precedente"
+
+msgid "next view"
+msgstr "vista successiva"
+
+msgid "Info fullscreen"
+msgstr "Info a schermo intero"
+
+msgid "YELLOW: Info fullscreen"
+msgstr "GIALLO: Info a schermo intero"
+
+msgid ""
+"OK / EXIT / YELLOW: Close -- LEFT / RIGHT / BLUE: Change view -- UP / DOWN: "
+"Scroll / adjust timing"
+msgstr ""
+"OK / EXIT / GIALLO: Chiudi -- SINISTRA / DESTRA / BLU: Cambia vista -- SU / "
+"GIÙ: Scorri / regola la sincronizzazione"
+
+msgid "Equalizer"
+msgstr "Equalizzatore"
+
+msgid "Equalizer settings"
+msgstr "Impostazioni equalizzatore"
+
+msgid "Equalizer audio output"
+msgstr "Uscita audio dell'equalizzatore"
+
+msgid "Preset"
+msgstr "Preset"
+
+msgid "Flat"
+msgstr "Piatto"
+
+msgid "Bass boost"
+msgstr "Enfasi dei bassi"
+
+msgid "Treble boost"
+msgstr "Enfasi degli acuti"
+
+msgid "Vocal"
+msgstr "Voce"
+
+msgid "Rock"
+msgstr "Rock"
+
+msgid "Pop"
+msgstr "Pop"
+
+msgid "Jazz"
+msgstr "Jazz"
+
+msgid "Classical"
+msgstr "Classica"
+
+msgid "Loudness"
+msgstr "Loudness"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid ""
+"A 10-band equalizer for everything MediaPlayer3 plays. When switched on, the"
+" program checks that the needed GStreamer packages are installed and offers "
+"to install them. Playback then runs through MediaPlayer3's own audio "
+"pipeline (default: no)."
+msgstr ""
+"Un equalizzatore a 10 bande per tutto ciò che riproduce MediaPlayer3. Quando"
+" viene attivato, il programma controlla che i pacchetti GStreamer necessari "
+"siano installati e propone di installarli. La riproduzione passa quindi "
+"dalla catena audio propria di MediaPlayer3 (predefinito: no)."
+
+msgid ""
+"Opens the equalizer: choose a preset or adjust the ten frequency bands with "
+"LEFT/RIGHT."
+msgstr ""
+"Apre l'equalizzatore: scegli un preset o regola le dieci bande con "
+"SINISTRA/DESTRA."
+
+msgid ""
+"Which GStreamer audio sink the equalizer uses. Automatic tries ALSA first. "
+"Change it only if there is no sound with the equalizer on."
+msgstr ""
+"Quale uscita audio GStreamer usa l'equalizzatore. Automatico prova prima "
+"ALSA. Cambia solo se con l'equalizzatore attivo non si sente nulla."
+
+msgid ""
+"UP/DOWN: select   LEFT/RIGHT: change (dB)   RED: reset to flat   GREEN: save"
+" as preset   OK/EXIT: close"
+msgstr ""
+"SU/GIÙ: seleziona   SINISTRA/DESTRA: modifica (dB)   ROSSO: azzera   VERDE: "
+"salva come preset   OK/EXIT: chiudi"
+
+msgid "The equalizer needs software that is not installed yet:"
+msgstr "L'equalizzatore richiede software non ancora installato:"
+
+msgid "Install it now? This downloads packages from the receiver's feed."
+msgstr ""
+"Installarlo ora? I pacchetti vengono scaricati dal feed del ricevitore."
+
+msgid "The equalizer is ready to use."
+msgstr "L'equalizzatore è pronto all'uso."
+
+msgid ""
+"The equalizer could not be enabled. If packages were installed, restart the "
+"receiver's GUI and try again."
+msgstr ""
+"Impossibile attivare l'equalizzatore. Se sono stati installati pacchetti, "
+"riavvia la GUI del ricevitore e riprova."
+
+msgid "BLUE: Equalizer"
+msgstr "BLUE: Equalizzatore"
+
+msgid "Custom (saved)"
+msgstr "Personalizzato (salvato)"
+
+msgid "Saved as the preset \"Custom (saved)\"."
+msgstr "Salvato come preset \"Personalizzato (salvato)\"."
+
+msgid ""
+"The RadioBrowser database can hold a lot of stations. This can limit the "
+"search, keeping your own database small (default: 0)."
+msgstr ""
+"Il database RadioBrowser può contenere moltissime stazioni. Questo limite "
+"restringe la ricerca e mantiene piccolo il proprio database (predefinito: "
+"0)."

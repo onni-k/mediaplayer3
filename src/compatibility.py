@@ -478,7 +478,13 @@ class Compatibility:
 
             return True
 
-        except ImportError:
+        except ImportError as error:
+
+            # 1.5.004: say why (the python3-sqlite3 package is missing, or its library is)
+            if not getattr(self, "_sqlite_error_logged", False):
+                self._sqlite_error_logged = True
+                logger.info("[Compatibility] import sqlite3 failed: %s (the system package python3-sqlite3 is not installed)", error)
+
             return False
 
     # ------------------------------------------------------------------
@@ -1362,6 +1368,18 @@ class Compatibility:
             "artist": "Unknown",
             "organization": "Unknown",
         }
+
+        # 1.6.000: while the equalizer pipeline plays, the tags come from it
+        try:
+            from . import equalizer
+
+            engine = equalizer.getActiveEngine()
+
+            if engine is not None:
+                return engine.getTags()
+
+        except Exception as error:
+            self._log(f"Equalizer tag lookup failed: {error}")
 
         navigation = self.getNavigationInstance()
 

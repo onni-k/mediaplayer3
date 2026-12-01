@@ -94,7 +94,7 @@ DOMAIN = "MediaPlayer3"
 # language needs both its own resources/locale/<code>/LC_MESSAGES/
 # MediaPlayer3.mo file (compiled from po/<code>.po -- see round 135's
 # own mediaplayer3.bb do_compile()) AND its code added here.
-AVAILABLE_LANGUAGES = ("en", "fi", "sv", "de", "es")
+AVAILABLE_LANGUAGES = ("en", "fi", "sv", "de", "es", "fr", "it", "pt", "pl")
 
 FALLBACK_LANGUAGE = "en"
 

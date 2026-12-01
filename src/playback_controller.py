@@ -1699,6 +1699,13 @@ class PlaybackController:
         if self._state != self.STATE_PLAYING:
             return
 
+        # 1.6.000: the equalizer's own pipeline reports the end of a track directly
+        if self._service.pollEnded():
+
+            self._handleTrackFinished()
+
+            return
+
         elapsed, duration = self._service.getPlaybackPosition()
 
         # Round 121: detects and recovers from the scenario above --

@@ -90,7 +90,7 @@ from .skin import resolve_skin_asset_path, to_opaque_skin_color
 # larger HD source for no benefit. Filenames within each folder still
 # match self._focus's own three values exactly
 # (musiclibrary_{focus}_active.png).
-SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 DEFAULT_SKIN_VARIANT = "light"
 
@@ -186,6 +186,20 @@ SKIN_PALETTES["vintage_radio"] = {
     "info_label_fg": "#FFC978",
     "selected_row_bg": "#C08A45",
     "selected_row_fg": "#1A1206",
+}
+
+# 1.5.009: Jukebox palette: cream panels in the chrome/neon frame, dark brown text, neon-blue active
+# tab text, blue hints -- the same look as the main screen (the pictures are resources/skins/jukebox).
+SKIN_PALETTES["jukebox"] = {
+    "panel_background_color": "#ECC58E",
+    "list_background_color": "#DDB377",
+    "panel_text_color": "#1A1208",
+    "header_inactive_fg": "#1A1208",
+    "header_active_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
+    "info_label_fg": "#0B4BB5",
+    "selected_row_bg": "#4C270E",
+    "selected_row_fg": "#FFE3B0",
 }
 
 
@@ -332,7 +346,7 @@ class MusicLibraryScreen(Screen, HelpableScreen):
         # hardcoded scrollbarBackgroundColor. No "info"-style widget
         # exists in this screen at all (confirmed by grep), so only
         # the scrollbar half of round 151's own fix applies here.
-        scrollbar_bg = "#3A2E1A" if self._skin_variant in ("test_skin", "vintage_radio") else "#E0E0E0"
+        scrollbar_bg = "#3A2E1A" if self._skin_variant in ("test_skin", "vintage_radio", "jukebox") else "#E0E0E0"
 
         def rect(x, y, w, h):
             return f'position="{int(x * sx)},{int(y * sy)}" size="{int(w * sx)},{int(h * sy)}"'

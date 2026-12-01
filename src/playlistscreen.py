@@ -172,7 +172,7 @@ from .skin import resolve_skin_asset_path, to_opaque_skin_color
 # "reuse Music Library's images and colours" pattern already used for
 # RadioBrowserScreen/BrowserScreen/PodcastScreen (rounds 54-56). Two
 # columns instead of three this time, per direct request.
-PLAYLIST_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+PLAYLIST_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 PLAYLIST_DEFAULT_SKIN_VARIANT = "light"
 
@@ -238,6 +238,20 @@ PLAYLIST_SKIN_PALETTES["vintage_radio"] = {
     "info_label_fg": "#FFC978",
     "selected_row_bg": "#C08A45",
     "selected_row_fg": "#1A1206",
+}
+
+# 1.5.009: Jukebox palette: cream panels in the chrome/neon frame, dark brown text, neon-blue active
+# tab text, blue hints -- the same look as the main screen (the pictures are resources/skins/jukebox).
+PLAYLIST_SKIN_PALETTES["jukebox"] = {
+    "panel_background_color": "#ECC58E",
+    "list_background_color": "#DDB377",
+    "panel_text_color": "#1A1208",
+    "header_inactive_fg": "#1A1208",
+    "header_active_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
+    "info_label_fg": "#0B4BB5",
+    "selected_row_bg": "#4C270E",
+    "selected_row_fg": "#FFE3B0",
 }
 
 
@@ -366,7 +380,7 @@ class PlaylistScreen(Screen, HelpableScreen):
         # Round 151, per direct request: see browserscreen.py's own
         # round 151 comment for the full reasoning -- same fix, same
         # scope (test_skin only).
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             scrollbar_bg = "#3A2E1A"
 

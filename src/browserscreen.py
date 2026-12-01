@@ -160,7 +160,7 @@ COLUMNS = ("directories", "files", "playlist")
 # light palette values, per the same "reuse Music Library's images
 # and colours" request already used for RadioBrowserScreen (round
 # 54).
-BROWSER_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio")
+BROWSER_SKIN_VARIANTS = ("light", "dark", "test_skin", "vintage_radio", "jukebox")
 
 BROWSER_DEFAULT_SKIN_VARIANT = "light"
 
@@ -240,6 +240,20 @@ BROWSER_SKIN_PALETTES["vintage_radio"] = {
     "info_label_fg": "#FFC978",
     "selected_row_bg": "#C08A45",
     "selected_row_fg": "#1A1206",
+}
+
+# 1.5.009: Jukebox palette: cream panels in the chrome/neon frame, dark brown text, neon-blue active
+# tab text, blue hints -- the same look as the main screen (the pictures are resources/skins/jukebox).
+BROWSER_SKIN_PALETTES["jukebox"] = {
+    "panel_background_color": "#ECC58E",
+    "list_background_color": "#DDB377",
+    "panel_text_color": "#1A1208",
+    "header_inactive_fg": "#1A1208",
+    "header_active_fg": "#4FB4FF",
+    "hint_fg": "#0B4BB5",
+    "info_label_fg": "#0B4BB5",
+    "selected_row_bg": "#4C270E",
+    "selected_row_fg": "#FFE3B0",
 }
 
 
@@ -371,7 +385,7 @@ class BrowserScreen(Screen, HelpableScreen):
         # LyricsFullscreenScreen. Both scoped to test_skin only, same
         # as round 150's own approach -- Light/Dark keep their
         # existing appearance unchanged.
-        if self._skin_variant in ("test_skin", "vintage_radio"):
+        if self._skin_variant in ("test_skin", "vintage_radio", "jukebox"):
 
             scrollbar_bg = "#3A2E1A"
 
